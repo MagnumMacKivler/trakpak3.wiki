@@ -57,3 +57,7 @@ Trackage sporting three or more parallel tracks can have any combination of beha
 ## Speed Limits
 
 Speed Limits for a stretch of track are denoted by a yellow, rectangular sign by the side of the tracks.
+
+## Signal Indications
+
+Signals in SNAGROAR are of a compound type, conveying both route and speed information. The aspects SNAGROAR uses are:
