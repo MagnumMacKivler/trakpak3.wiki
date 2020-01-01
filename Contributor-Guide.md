@@ -59,7 +59,13 @@ For UnlitGeneric materials:
 1. Add "$model 1" into the shader.
 2. Change any "$color" to "$color2".
 
+## Sounds
 
+Sounds are organized by national applicability like materials, textures, and models are. So a US-style crossing bell goes in `sound/trakpak3_us`, and so on.
+
+## Lua
+
+Most of the lua stuff that devs and mappers will need to worry about goes in `lua/trakpak3`. That's where things like signal system definitions and node files are kept.
 
 # Modeling
 
