@@ -1,4 +1,21 @@
 This page will discuss the organization systems and tools we will use to make content for Trakpak3.
+# The File System
+
+Because it is expected that Trakpak3 will contain an enormous amount of models, materials, lua, etc., I've had to re-think my previous organization system.
+
+## Models
+
+### Track
+
+When generating track using John Henry, the E2 will take care of most of this for you.
+
+Track will be organized by gauge, signified by a short identifier such as "rsg" for standard gauge, "2ft" for 2-foot narrow gauge, etc. This identifier should be unique, and will be appended onto the end of "modes/trakpak3_" for a folder name. Thus standard gauge track goes in the `models/trakpak3_rsg` folder, and 2-foot goes in the `models/trakpak3_2ft` folder.
+
+The identifier should describe what makes this group of track unique. It is possible to have two sets of track that are different in some way - for example, a 2-foot track pack *with* ballast and a 2-foot track pack *without* ballast (and 3D ties in place of it). The identifier should be different for each group, so you could have "trakpak3_2ft" for the ballasted pack, and "trakpak3_2ft_noballast" for the non-ballasted pack, for example.
+
+Within the individual gauge folder, track should be further organized by piece type. This should be a 3-character identifier: `str` for straights, `arc` for arc curves, `ban` for banked arc curves, `bez` for Bezier curves, `swi` for switches, `spl` for special track.
+
+Straights don't require any further organization past this point, as the model name should be encoded with the rest of the information needed to describe the piece.
 
 # Modeling
 
