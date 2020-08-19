@@ -1,7 +1,11 @@
 # SNAGROAR
 (Simplified North American Gmod Railroad Operations And Rules)
 
-SNAGROAR is a list of operating rules to be used on North American maps featuring Trakpak3. SNAGROAR is not based exclusively off any real rulebook; instead, it condenses as many generic, universal rules into a system that is easy to follow in Garry's Mod.
+**Page is heavy WIP**
+
+SNAGROAR is a list of operating rules that can be used on North American maps featuring Trakpak3. SNAGROAR is not based exclusively off any real rulebook; instead, it condenses as many generic, universal rules into a system that is easy to follow in Garry's Mod.
+
+Unofficially, SNAGROAR is the rule system used by the Appalachia Northern Railroad.
 
 ## Units of Measure
 SNAGROAR uses player scale for all measurements and calculations. Player Scale is defined as follows:
