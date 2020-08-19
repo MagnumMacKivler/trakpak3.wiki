@@ -98,7 +98,7 @@ Restricted Speed's most profound contribution, however, is its ability to modify
 
 Some railroads, like the B&O all the way up to CSX, took it a step further and equated Stop and Proceed to Restricting, which means that trains aren't even required to stop, and can simply roll on by at Restricted speed.
 
-Another example of how Restricted Speed modifies a Stop signal is the Grade Signal. It requires a lot of fuel to start a heavy train from a dead stop, and fuel costs money. It also takes time to fully stop, then release the brakes, then get going again, and time is money. Rather waste money^2 having engineers hill start their trains every time they come to a Stop and Proceed signal, the addition of a G plate (G for "Grade") allows high-tonnage freight trains to treat the signal as Restricting instead of Stop and Proceed.
+Another example of how Restricted Speed modifies a Stop signal is the Grade Signal. It requires a lot of fuel to start a heavy train from a dead stop, and fuel costs money. It also takes time to fully stop, then release the brakes, then get going again, and time is money. Rather than waste money^2 having engineers hill start their trains every time they come to a Stop and Proceed signal, the addition of a G plate (G for "Grade") allows high-tonnage freight trains to treat the signal as Restricting instead of Stop and Proceed. As the name suggests, Grade Signals are only used on grades.
 
 Small optimizations like Stop and Proceed and Grade Signals play a big part in minimizing delays and help the railroad run like a well-oiled machine.
 
