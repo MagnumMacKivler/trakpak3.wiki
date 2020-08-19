@@ -50,7 +50,7 @@ This can all be confusing, so here's an example to illustrate what I mean.
 
 Suppose you're making a stop sign model in Hammer. It needs two textures, one for the pole and one for the bright red stop sign face. Let's say those textures are `materials/trakpak3_common/metal/metal_silver.vtf` and `materials/trakpak3_us/signage/stopsign.vtf`. You need to have one material for each (`materials/trakpak3_common/metal/metal_silver.vmt` and `materials/trakpak3_us/signage/stopsign.vmt`), and these materials reference the two VTFs internally.
 
-So you make the model and compile it, and now the model needs materials. The easy way to do this is to copy the material files (NOT the texture files) into whatever folder the model uses ($cdmaterials in the .QC file) and change the shader. So let's say the model uses `models/trakpak3_us/signage` as its material folder. You'd copy the material files over to get `materials/models/trakpak3_us/signage/metal_silver.vmt` and `materials/models/trakpak3_us/signage/stopsign.vmt`.
+So you make the model and compile it, and now the model needs materials. The easy way to do this is to copy the material files (NOT the texture files) into whatever folder the model uses ($cdmaterials in the .QC file) and change the shader. So let's say the model uses `models/trakpak3_us/signage` as its material folder. You'd copy the material files over to get `materials/models/trakpak3_common/signage/metal_silver.vmt` and `materials/models/trakpak3_us/signage/stopsign.vmt`. If you use multiple $cdmaterials lines, the model will accept any materials that match the required names in any of the $cdmaterials directories.
 
 > Note: Propper by default will automatically convert materials for you. However if your textures have any kind of material proxies in them (used for animated textures and color-forcing in gmod), they will break because Propper lowercases the whole file. It's better to either delete these material files or tell Propper not to compile them at all by using the "-nomaterials" parameter in the command line.
 
@@ -72,19 +72,19 @@ Sounds are organized by national applicability like materials, textures, and mod
 
 ## Lua
 
-Most of the lua stuff that devs and mappers will need to worry about goes in `lua/trakpak3`. That's where things like signal system definitions and node files are kept.
+Most of the lua stuff that devs and mappers will need to worry about goes in `lua/trakpak3`. That's where things like signal system definitions and node files are kept. For any lua included with individual maps, the files will go in `addons/lua/trakpak3`.
 
 # Modeling
 
-For visual consistency, it is recommended that Trakpak3 models be made in Hammer, and compiled into models via Propper. If you can make it look visually consistent, you can use any modeling program you like, of course. Textures should be tileable (seamless) and shareable between models to the maximum extent possible.
+For visual consistency, it is recommended that Trakpak3 models be made in Hammer, and compiled into models via Propper. If you can make it look visually consistent, you can use any modeling program you like, of course. Hammer makes extensive use of tileable (seamless) textures and many materials per model. Textures should be seamless to the maximum extent possible because of the way textures rendered in source blur pixels together when viewed at a distance. For example, suppose you have a texture consisting of a red block surrounded by black. If you UV map a face to cover only the red block, the face in-game will have black around the edges.
 
-Certain Trakpak3 models (such as switch stands, crossing gates, semaphore signals) should have animations. For that, I use Blender. If you prefer something else, you can go ahead and use that. A guide on how to make Propper models work with Blender (and how to animate them) can be found [HERE].
+Certain Trakpak3 models (such as switch stands, crossing gates, semaphore signals) should have animations. For that, I make the meshes in Hammer and use Blender to animate them. If you prefer something else, you can go ahead and use that. A guide on how to make Propper models work with Blender (and how to animate them) can be found [HERE, LINK TBA].
 
 ## The Track
 
-Most Basic Track will be created using John Henry. That includes all straights, arc curves, banked arc curves, Bezier curves, and simple (single) switches. A full guide to John Henry can be located [HERE]. John Henry exports track to VMF format for use with Hammer + Propper. I may also create an SMD exporter for it.
+Most Basic Track will be created using John Henry. That includes all straights, arc curves, banked arc curves, Bezier curves, and switches. A full guide to John Henry can be located [HERE, LINK TBA]. It is preferred that you use the SMD export option unless necessary for creating nonstandard track as the SMD option will animate switches for you and is not subject to Hammer's lossy VMF save/load process.
 
-Special Track will have to be manually created. Special Track includes pieces such as bridges, slip switches and crossovers, diamonds, gauntlet track, turntables, bumpers and wheel stops, etc. Of course, you can use the base track that John Henry spits out to make special track.
+Special Track will have to be manually created. Special Track includes pieces such as bridges, slip switches, diamonds, gauntlet track, turntables, bumpers and wheel stops, etc. Of course, you can use the base track that John Henry spits out to make special track.
 
 ## Roads
 
