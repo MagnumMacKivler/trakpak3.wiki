@@ -1,20 +1,34 @@
 Before you jump into the fascinating rabbit hole that is adding signals to a map, it's important that you have a good grasp of what exactly signals are for and how they work.
 
 This page covers the theory behind signal systems and is a helpful resource for those interested in designing their own signaling system from the ground up, rather than simply implement an existing system in Gmod. For an in-depth tutorial on how to use SigEdit (Trakpak3's in-game signal system editor), click here. (Link TBA)
-[Introduction](www.google.com)
-[Terminology](www.google.com)
-    [Rule vs. Aspect](www.google.com)
-    [Signal Aspects](www.google.com)
-    [Heads and Arms](www.google.com)
-[How Signals Work](www.google.com)
-    [Basic Signaling System](www.google.com)
-    [Automatic Block Signaling](www.google.com)
-    [Route Signaling and Speed Signaling](www.google.com)
-        [Route Signaling](www.google.com)
-        [Speed Signaling](www.google.com)
-        [Approaches, Approaches, Approaches](www.google.com)
-    [Better Living Through Restricting](www.google.com)
-[External Control](www.google.com)
+
+[Introduction](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#introduction)
+
+[Terminology](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#terminology)
+
+    [Rule vs. Aspect](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#rule-vs-aspect)
+
+    [Signal Aspects](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#signal-aspects)
+
+    [Heads and Arms](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#heads-and-arms)
+
+[How Signals Work](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#how-signals-work)
+
+    [Basic Signaling System](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#basic-signaling-system)
+
+    [Automatic Block Signaling (ABS)](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#automatic-block-signaling-abs)
+
+    [Route Signaling and Speed Signaling](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#route-signaling-and-speed-signaling)
+
+        [Route Signaling](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#route-signaling)
+
+        [Speed Signaling](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#speed-signaling)
+
+        [Approaches, Approaches, Approaches](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#approaches-approaches-approaches)
+
+    [Better Living Through Restricting](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#better-living-through-restricting)
+
+[External Control](https://github.com/MagnumMacKivler/trakpak3/wiki/A-Brief-Explanation-of-Railroad-Signals#external-control)
 
 # Introduction
 
