@@ -34,7 +34,7 @@ Special track can have any level of organization deemed necessary, since there i
 
 ### Everything Else
 
-Non-track models are organized by the nation they are for. As with track, a short identifier should be used, appended to the folder name. So for example, a US-style station platform model would go in `models/trakpak3_us', and a British-style platform walkover would go in `models/trakpak3_uk`, and a Japanese-style crossing gate would go in `models/trakpak3_japan`, etc. If a country's folder name has been used already, try to coordinate your folder name to match it.
+Non-track models are organized by the nation they are for. As with track, a short identifier should be used, appended to the folder name. So for example, a US-style station platform model would go in `models/trakpak3_us`, and a British-style platform walkover would go in `models/trakpak3_uk`, and a Japanese-style crossing gate would go in `models/trakpak3_japan`, etc. If a country's folder name has been used already, try to coordinate your folder name to match it.
 
 Models that can be used by many nations should go in the `models/trakpak3_common` folder.
 
