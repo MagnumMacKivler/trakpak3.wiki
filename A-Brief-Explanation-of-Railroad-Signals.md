@@ -78,7 +78,7 @@ __X Approach__
 
 Signal rules with some keyword immediately before "Approach" mean the signal is an Approach signal (next signal is Stop) with a maximum speed limit, or a diverging route. So for example, Slow Approach means you must pass this signal at Slow speed and then prepare to stop. Diverging Approach is a regular Approach signal with the knowledge that you're taking a diverging route (speed limit may or may not apply).
 
-__Approach X __
+__Approach X__
 
 Signal rules with some keyword immediately after "Approach" mean the signal can be passed at full speed, but that the next signal is limited to the keyword speed. In a way, these signals are actually modifications of Clear, rather than Approach, because you're not required to *stop* at the next signal. For example, Approach Slow means you can pass this signal at full speed, but the next signal is a slow speed signal (like Slow Clear or Slow Approach). An Approach Diverging signal would mean that the next signal is a diverging signal. By this logic, the regular "Approach" signal could be thought of as an "Approach Stop" since you can pass it at full speed but the next signal requires you to stop. I've only ever seen one signaling system (CROR) implement it that way, however; since all of CROR's signals speak entirely in speed terms, they call Approach "Clear to Stop".
 
