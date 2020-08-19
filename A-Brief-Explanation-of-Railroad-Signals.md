@@ -1,5 +1,21 @@
 Before you jump into the fascinating rabbit hole that is adding signals to a map, it's important that you have a good grasp of what exactly signals are for and how they work.
 
+This page covers the theory behind signal systems and is a helpful resource for those interested in designing their own signaling system from the ground up, rather than simply implement an existing system in Gmod. For an in-depth tutorial on how to use SigEdit (Trakpak3's in-game signal system editor), click here. (Link TBA)
+[Introduction](www.google.com)
+[Terminology](www.google.com)
+    [Rule vs. Aspect](www.google.com)
+    [Signal Aspects](www.google.com)
+    [Heads and Arms](www.google.com)
+[How Signals Work](www.google.com)
+    [Basic Signaling System](www.google.com)
+    [Automatic Block Signaling](www.google.com)
+    [Route Signaling and Speed Signaling](www.google.com)
+        [Route Signaling](www.google.com)
+        [Speed Signaling](www.google.com)
+        [Approaches, Approaches, Approaches](www.google.com)
+    [Better Living Through Restricting](www.google.com)
+[External Control](www.google.com)
+
 # Introduction
 
 A signal's primary purpose is to prevent accidents resulting from trains hitting things they should not hit. This includes other trains, but also broken rails, workmen and their equipment, or improperly-thrown switches. If a signaling system does absolutely nothing else, it should prevent accidents.
@@ -10,7 +26,7 @@ Compared to computer systems, signals are often quite simple for the ease of des
 
 ## Terminology
 
-__Rule vs. Aspect__
+### Rule vs. Aspect
 
 Strictly speaking, the "Aspect" is what the signal is physically showing (colors, arm positions, etc). The "Rule" is how you're supposed to interpret the Aspect, and is expectedly found in the railroad's rulebook.
 
@@ -18,7 +34,7 @@ For example, take a single red light. The "Aspect" is red, and the "Rule" is (pr
 
 If someone is talking about a "Stop Aspect" or a "Clear Aspect" or a "Medium Approach Aspect" or something of that nature, it's okay to assume they're referring to a color combination that translates to the rule with that name, so "Aspect" can be used interchangeably with "Rule" in most cases.
 
-__Signal Aspects__
+### Signal Aspects
 
 Most modern signals transmit information to the engineer by way of a colored light of some sort. Examples are the Color Light (CL), and Searchlight (SL) signals found on almost many railroads worldwide. You may recognize __Red__, __Yellow__, and __Green__ if you've ever rode in an automobile. Note that the Green often has a slight aqua/bluish component to it, and that the Yellow has a noticeable reddish component, making it look more golden than actual, pure yellow. A fourth common color is __Lunar White__ (Lunar for short), which appears as a cool, slightly bluish white. It is noticeably different from "Regular" white, which has a very slight reddish/yellowish tint to it.
 
@@ -26,7 +42,7 @@ Less common signal colors include __Blue__, __Purple__, __Lemon Yellow__, and __
 
 Earlier signals, such as the semaphore, Hall Disc, banner, and ball signals used lamps (or lanterns) only during the night, when their "primary" form of indication wasn't visible. Semaphores used the position of a rotating arm, which could be vertical, diagonal, or horizontal. Hall Disc signals used a disc of cloth that was rotated out of view by an electromagnet. Banner signals used a rotating target (just like a switch stand), and ball signals used a ball that was raised and lowered by a pulley.
 
-__Heads and Arms__
+### Heads and Arms
 
 Most signals are referred to as having multiple __Heads__. These multiple heads are shown together, often vertically arranged. The combination of aspects shown on the different heads can be used to indicate many different rules.
 
@@ -68,7 +84,7 @@ In a Speed Signaling system, the signal rules include information about track oc
 
 Like route signal rules, speed signal rules are also modifications of the fundamental rules. Speed Signaling matches these rules to a speed keyword rather than an exact number; the value of the keyword is found in the rulebook. For example, an interlocking route that can be traversed at no greater than 30 miles per hour will display a Medium Clear or Medium Approach signal. In the rulebook, it will say that Medium means 30 MPH. In the US, signal speeds are typically Slow (usually 15-20 MPH), Medium (usually 30 MPH), and Limited (usually 45 MPH). Clear and Approach are passable at the maximum rated speed for the track.
 
-### Approaches, Approaches, Approaches
+## Approaches, Approaches, Approaches
 
 For both Route Signaling and Speed signaling systems, multi-head signals are typically only used before entering an interlocking; signals on multi-block rights of way are typically only single-headed. Multi-head signals are also usually found one block before the interlocking signals, too. Just like with the Approach signal, trains need advance warning when there is a reduced speed signal ahead so they can slow down in time to pass it safely.
 
@@ -86,7 +102,7 @@ __X Approach Y__
 
 These seem the most confusing, but really aren't; they are a combination of the above two schemes. X is the keyword for this signal, Y is the keyword for the next signal. For example, "Medium Approach Slow" means you can pass this signal at Medium speed, and be prepared to pass the next signal at Slow speed. These are highly specialized signals, used only in places with complex trackwork; normally, the description for reduced speed Clear signals stipulates that once you've passed through the interlocking entirely, you can accelerate to full speed. If for some reason you need to stay at a reduced speed all the way to the next signal, X Approach Y rules are used.
 
-### Restricting
+## Better Living Through Restricting
 
 So far I've been using the term "fundamental rules" to reflect three common rules nearly every modern signal system has: Stop, Approach, and Clear. But I did mention before that there were *four* fundamental rules. Say hello to __Restricting__, and its good friend, __Restricted Speed__.
 
