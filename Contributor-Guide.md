@@ -13,21 +13,28 @@ Track will be organized by gauge, signified by a short identifier such as "rsg" 
 
 The identifier should describe what makes this group of track unique. It is possible to have two sets of track that are different in some way - for example, a 2-foot track pack *with* ballast and a 2-foot track pack *without* ballast (and 3D ties in place of it). The identifier should be different for each group, so you could have "trakpak3_2ft" for the ballasted pack, and "trakpak3_2ft_noballast" for the non-ballasted pack, for example.
 
-Within the individual gauge folder, track should be further organized by piece type. This should be a 3-character identifier: `str` for straights, `arc` for arc curves, `ban` for banked arc curves, `bez` for Bezier curves, `swi` for switches, `spl` for special track.
+Within the individual gauge folder, track should be further organized by piece type. These should be:
+- `straights` for straights
+- `arcs` for arc curves
+- `banked` for banked arc curves
+- `bends` for parallel Bezier curves (End Direction == Start Direction)
+- `dynamics` for non-parallel Bezier Curves (End Direction =/= Start Direction)
+- `switches` for switches
+- `spl` for special track.
 
 Straights don't require any further organization past this point, as the model name should be encoded with the rest of the information needed to describe the piece.
 
 Arcs and Banked Arcs are organized by curve radius. A 2048-radius curve goes in the `r2048` folder, and so on. Beyond that, the model name is encoded similar to the straight pieces.
 
-Bezier curves are organized by their *minimum* curve radius. This represents the effective curve radius of the tightest segment joint in the curve, since the tightest one would limit the speed of any train going through it. This is hard to find so John Henry calculates it for you. A curve with a minimum radius of 3072 goes in the `minr_3072` folder, and so on. Once again, the model name is encoded.
+Bezier curves (bends and dynamics) require no further subcategorization. The model name is encoded with the rest of the information needed.
 
-Switches are organized by the combination of track pieces that make it up. Switches can be made from a straight and an arc or Bezier curve, or any combination of two arc and Bezier curves. Furthermore, a switch has a Main (MN) and Diverging (DV) component. A switch whose MN path is straight and whose DV path is an arc curve goes in the "str_arc" folder. A switch whose MN path is a Bezier curve and whose DV path is straight goes in the "bez_str" folder, and so on. The model name is encoded with the rest of the info needed.
+Switches are then categorized into the following subfolders: `turnouts` for straight/arc, `sidings` for straight/bend, `xover` for straight/bend crossovers, `wyes` for symmetrical arc/arc, `str_bez` for straight/dynamic, `arc_arc` for asymmetrical arc/arc, `arc_bez` and `bez_arc` for miscellaneous arc/bezier and bezier/arc, and `bez_bez` for miscellanous bezier/bezier. The model name is encoded with the rest of the info needed.
 
 Special track can have any level of organization deemed necessary, since there is no standardized system for it.
 
 ### Everything Else
 
-Non-track models are organized by the nation they are for. As with track, a short identifier should be used, appended to the folder name. So for example, a US-style station platform model would go in `models/trakpak3_us', and a British-style platform walkover would go in `models/trakpak3_uk`, and a Japanese-style crossing gate would go in `models/trakpak3_jap`, etc.
+Non-track models are organized by the nation they are for. As with track, a short identifier should be used, appended to the folder name. So for example, a US-style station platform model would go in `models/trakpak3_us', and a British-style platform walkover would go in `models/trakpak3_uk`, and a Japanese-style crossing gate would go in `models/trakpak3_japan`, etc. If a country's folder name has been used already, try to coordinate your folder name to match it.
 
 Models that can be used by many nations should go in the `models/trakpak3_common` folder.
 
