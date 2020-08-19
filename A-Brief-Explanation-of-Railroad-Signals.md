@@ -76,7 +76,7 @@ As a result of this need for advance warning, roughly half of all signals in a m
 
 __X Approach__
 
-Signal rules with some keyword immediately before "Approach" mean the signal is an Approach signal (next signal is Stop) with a maximum speed limit, or a diverging route. So for example, Slow Approach means you must pass this signal at Slow speed and then prepare to stop. Diverging Approach is a regular Approach signal with the knowledge that you're taking a diverging route (speed limit may or may not apply).
+Signal rules with some keyword immediately before "Approach" mean the signal is an Approach signal (next signal is Stop) with a maximum speed limit, or a diverging route. So for example, Slow Approach means you must pass this signal at Slow speed and then prepare to stop. Diverging Approach is a regular Approach signal with the knowledge that you're taking a diverging route (speed limit may or may not apply). The same logic applies for "X Clear" signals (Medium Clear, Limited Clear, Slow Clear, and so on), though of course the train isn't required to stop at the next signal.
 
 __Approach X__
 
