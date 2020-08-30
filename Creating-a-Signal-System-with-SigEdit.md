@@ -19,3 +19,19 @@ Immediately after you complete the last step, you should find yourself face to f
 Using the tabs at the top of the window, navigate to the `Save Signal System` window. Type in a name for your signal system (avoid using nonstandard characters; it's a file name), and hit the `Save Signal System` button. If everything is successful, a chat message should appear, indicating that the file is saved correctly.
 
 ![Imgur](https://i.imgur.com/zXZGyN7.png)
+
+It is recommended that you save frequently while making signal systems.
+
+# Define Rules
+
+Now that we have a basic save set up, we can start defining the list of rules that the signal system can display. Use the tabs at the top of the window to navigate to the `Define Rules` window.
+
+![Imgur](https://i.imgur.com/zjtxhsf.png)
+
+Each Rule we make corresponds to a signal indication from the railroad's rulebook. Looking at our D&H signal chart, we can see there are a total of 9 rules: Stop, Stop and Proceed, Medium Approach, Approach, Medium Approach Medium, Medium Clear, Advance Approach, Approach Medium, and Clear. Let's start from the most restrictive of the list and work our way up.
+
+Start by typing the first rule name (Stop) into the Rule Name box. Then, click on the Signal Speed dropdown and select "Stop/Danger". Type the signal's description into the Signal Description box. Lastly, select a Rule Color. The Rule Color is *not* what the signal will show (we will configure that later). Instead, this is the color that the engineer will see when he/she uses Signal Vision to decode signals in-game. For this Stop rule, we will choose Red. When all the information is filled out, press "Add New Rule" and the rule will be added to the table above.
+
+![Imgur](https://i.imgur.com/3645jio.png)
+
+Now, all you have to do is repeat the process for the other rules. If a signal requires a train to stop (but then allows it to proceed, typically at restricted speed), then it's recommended to set the rule's Signal Speed to "Restricted" instead of "Stop/Danger".
