@@ -30,8 +30,26 @@ Now that we have a basic save set up, we can start defining the list of rules th
 
 Each Rule we make corresponds to a signal indication from the railroad's rulebook. Looking at our D&H signal chart, we can see there are a total of 9 rules: Stop, Stop and Proceed, Medium Approach, Approach, Medium Approach Medium, Medium Clear, Advance Approach, Approach Medium, and Clear. Let's start from the most restrictive of the list and work our way up.
 
-Start by typing the first rule name (Stop) into the Rule Name box. Then, click on the Signal Speed dropdown and select "Stop/Danger". Type the signal's description into the Signal Description box. Lastly, select a Rule Color. The Rule Color is *not* what the signal will show (we will configure that later). Instead, this is the color that the engineer will see when he/she uses Signal Vision to decode signals in-game. For this Stop rule, we will choose Red. When all the information is filled out, press "Add New Rule" and the rule will be added to the table above.
+Start by typing the first rule name (Stop) into the Rule Name box. Then, click on the Signal Speed dropdown and select "Stop/Danger". Type the signal's description into the Signal Description box. Lastly, select a Rule Color. The Rule Color is *not* what the signal will show (we will configure that later). Instead, this is the color that the engineer will see when he/she uses Signal Vision to decode signals in-game. For this Stop rule, we will choose Red. When all the information is filled out, press `Add New Rule` and the rule will be added to the table above.
 
 ![Imgur](https://i.imgur.com/3645jio.png)
 
 Now, all you have to do is repeat the process for the other rules. If a signal requires a train to stop (but then allows it to proceed, typically at restricted speed), then it's recommended to set the rule's Signal Speed to "Restricted" instead of "Stop/Danger".
+
+![Imgur](https://i.imgur.com/uyVdM04.png)
+
+Some tips and tricks for defining rules:
+
+* If you click a rule in the table at the top, the information will auto-populate into the boxes at the bottom. If desired, you can make changes and then press `Update Selected` to apply them.
+* The text boxes can be cleared by pressing `Clear Data Entry`. This will not affect the rules in the table above.
+* The table items can be reordered by selecting the item and pressing the `Move Up` or `Move Down` buttons. Order doesn't matter functionally, but it helps to keep things organized.
+
+Once you're done defining rules, go ahead and Save.
+
+# Defining Signal Types and Tags
+
+Use the tabs again to navigate to the `Define Signal Types & Tags` window. Here we see two sets of buttons and text boxes that are used to generate a simple list.
+
+### Signal Types
+
+Some signal systems use many different signal types to show specific rules. For example, a railroad might use Color Light signals, Semaphores, and Position Light signals - and they all have different ways to show "Stop"! Some might use bodygroups, some may use skins, and some may use animation cycle (fraction), and some may use different values for each one. To organize these, signals should be split up into Signal Types; all the signals in one Signal Type should behave the same for each rule they are expected to show.
