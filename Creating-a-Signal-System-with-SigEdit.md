@@ -12,6 +12,8 @@ Upon pressing the key for the first time, you should be greeted by a small windo
 
 ![New/Load](https://i.imgur.com/2rOgPY7.png)
 
+to load an existing signal system to edit, type the filename of the saved signal system (located in `garrysmod/data/trakpak3/signalsystems/` ) without the extension (no ".txt") and press `Load Existing`.
+
 # Create a Save
 
 Immediately after you complete the last step, you should find yourself face to face a much larger window. Before we can start filling out information, it's important to set up a save in case you crash or need to work on this later.
@@ -59,3 +61,9 @@ Some signal systems use many different signal types to show specific rules. For 
 For the purposes of this test, we'll be setting up two different signal types: one for Color Light / Searchlight signals (they use the same system), and one for semaphores. In the Signal Type Name box, type `cl_high` and press `Add Signal Type`. Then do the same again, but this time type `uq_high` into the box first ("CL" stands for Color Light, and "UQ" stands for Upper Quadrant [Semaphore] ). As always, don't forget to save.
 
 ![Imgur](https://i.imgur.com/XJYJlVo.png)
+
+### Tags
+
+Tags are additional information that the mapper can assign to a signal to give it hints as to what rule to display under specific circumstances. For example, tags can be used to make a signal Permissive; instead of displaying Stop, it would display Stop and Proceed instead. Tags can also be used to limit a signal's speed, picking only slow speed aspects for a signal with the "slow" tag set for example. Tags are used later on in the Logic Editor. For now, add the tags `abs` and `medium` using the same method as above. Don't forget to save!
+
+![Imgur](https://i.imgur.com/7I59bvY.png)
