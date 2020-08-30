@@ -11,3 +11,11 @@ Next, you're going to want to bind a key to the console command `tp3_signal_edit
 Upon pressing the key for the first time, you should be greeted by a small window with a couple of buttons and a text box. The text box can be used to load an existing signal system later, but for now, just press `Create New`.
 
 ![New/Load](https://i.imgur.com/2rOgPY7.png)
+
+# Create a Save
+
+Immediately after you complete the last step, you should find yourself face to face a much larger window. Before we can start filling out information, it's important to set up a save in case you crash or need to work on this later.
+
+Using the tabs at the top of the window, navigate to the `Save Signal System` window. Type in a name for your signal system (avoid using nonstandard characters; it's a file name), and hit the `Save Signal System` button. If everything is successful, a chat message should appear, indicating that the file is saved correctly.
+
+![Imgur](https://i.imgur.com/zXZGyN7.png)
