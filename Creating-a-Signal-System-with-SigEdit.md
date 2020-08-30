@@ -1,3 +1,5 @@
+## (WIP)
+
 In this tutorial, we'll walk through how to create a simple signaling system using SigEdit, Trakpak3's in-game signal system editor.
 
 # Getting Started
@@ -12,7 +14,7 @@ Upon pressing the key for the first time, you should be greeted by a small windo
 
 ![New/Load](https://i.imgur.com/2rOgPY7.png)
 
-to load an existing signal system to edit, type the filename of the saved signal system (located in `garrysmod/data/trakpak3/signalsystems/` ) without the extension (no ".txt") and press `Load Existing`.
+To load an existing signal system to edit, type the filename of the saved signal system (located in `garrysmod/data/trakpak3/signalsystems/` ) without the extension (no ".txt") and press `Load Existing`.
 
 # Create a Save
 
