@@ -53,3 +53,9 @@ Use the tabs again to navigate to the `Define Signal Types & Tags` window. Here 
 ### Signal Types
 
 Some signal systems use many different signal types to show specific rules. For example, a railroad might use Color Light signals, Semaphores, and Position Light signals - and they all have different ways to show "Stop"! Some might use bodygroups, some may use skins, and some may use animation cycle (fraction), and some may use different values for each one. To organize these, signals should be split up into Signal Types; all the signals in one Signal Type should behave the same for each rule they are expected to show.
+
+![Imgur](https://i.imgur.com/SQ7PNsD.png)
+
+For the purposes of this test, we'll be setting up two different signal types: one for Color Light / Searchlight signals (they use the same system), and one for semaphores. In the Signal Type Name box, type `cl_high` and press `Add Signal Type`. Then do the same again, but this time type `uq_high` into the box first ("CL" stands for Color Light, and "UQ" stands for Upper Quadrant [Semaphore] ). As always, don't forget to save.
+
+![Imgur](https://i.imgur.com/XJYJlVo.png)
