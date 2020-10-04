@@ -18,9 +18,9 @@ Upon pressing the key for the first time, you should be greeted by a small windo
 
 ![New/Load](https://i.imgur.com/2rOgPY7.png)
 
-Since we're making a signal system from scratch, we're going to want to create a new one. To create a new signal system:
+Since we're making a signal system from scratch, we're going to want to create a new one.
 
-1. Press `Create New`.
+To create a new signal system, press `Create New`.
 
 The text box can be used to load an existing signal system later. To load an existing signal system to edit:
 
