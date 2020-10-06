@@ -1,4 +1,4 @@
-Back to Main Page
+[Back to Main Page](https://github.com/MagnumMacKivler/trakpak3/wiki)
 
 # BodyGroup, Animation, and Skin (BGAS) Guides
 
