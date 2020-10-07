@@ -6,7 +6,7 @@ Trakpak3 has a large variety of models with many nonstandard combinations for bo
 
 ## BGAS Guides by Category
 
-Signals
+[Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Signals)
 
 Signage
 
