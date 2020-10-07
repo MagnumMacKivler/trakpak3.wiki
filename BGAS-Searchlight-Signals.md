@@ -21,4 +21,4 @@ The single model for a high Searchlight signal can display all four aspects, alt
 | 6 | Green |
 | 7 | Flashing Green |
 
-*Follows the Trakpak3 Standard Color Arrangement (SCA)
+*Follows the Trakpak3 [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement)
