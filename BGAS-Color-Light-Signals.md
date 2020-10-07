@@ -27,7 +27,7 @@ The model name describes the colors the signals can display; `r` for Red, `l` fo
 | 6 | Green |
 | 7 | Flashing Green |
 
-*Follows the Trakpak3 Standard Color Arrangement (SCA)
+*Follows the Trakpak3 [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement)
 
 ## Dwarf Signals
 
@@ -54,4 +54,4 @@ The dwarf signals have an additional feature of being able to substitute Red (an
 | 6 | Off | Green | Green | Green |
 | 7 | Off | Flashing Green | Flashing Green | Flashing Green |
 
-* Follows the Trakpak3 Standard Color Arrangement (SCA)
+* Follows the Trakpak3 [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement)
