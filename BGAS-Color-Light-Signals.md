@@ -16,7 +16,7 @@ The model name describes the colors the signals can display; `r` for Red, `l` fo
 
 **Bodygroups:**
 
-| Option | Color (BG1) | Target/Baffles (BG2)
+| Option | Color (BG1)* | Target/Baffles (BG2)
 |-----|-----|-----|
 | 0 | Off | Target with Standard Baffles |
 | 1 | Red | Target with Vader Baffle |
@@ -26,6 +26,8 @@ The model name describes the colors the signals can display; `r` for Red, `l` fo
 | 5 | Flashing Yellow |
 | 6 | Green |
 | 7 | Flashing Green |
+
+*Follows the Trakpak3 Standard Color Arrangement (SCA)
 
 ## Dwarf Signals
 
@@ -39,7 +41,9 @@ The dwarf signals use the same naming system as the above, but the Lens color bo
 
 The dwarf signals have an additional feature of being able to substitute Red (and Flashing Red) for Purple (And Flashing Purple).
 
-| Option | Lens 1 (BG1) | Lens 2 (BG2) | Lens 3 (BG3) | Lens 4 (BG4) | Skin |
+**Bodygroups and Skins:**
+
+| Option | Lens 1 (BG1)* | Lens 2 (BG2)* | Lens 3 (BG3)* | Lens 4 (BG4)* | Skin |
 |-----|-----|-----|-----|-----|-----|
 | 0 | Off | Off | Off | Off | "Red" is Red |
 | 1 | Red | Off | Off | Off | "Red" is Purple |
@@ -49,3 +53,5 @@ The dwarf signals have an additional feature of being able to substitute Red (an
 | 5 | Off | Flashing Yellow | Flashing Yellow | Off |
 | 6 | Off | Green | Green | Green |
 | 7 | Off | Flashing Green | Flashing Green | Flashing Green |
+
+* Follows the Trakpak3 Standard Color Arrangement (SCA)
