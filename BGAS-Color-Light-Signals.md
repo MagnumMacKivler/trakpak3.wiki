@@ -1,3 +1,5 @@
+[Back to Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Signals)
+
 Color Light signals are commonly used worldwide for their simplicity, robustness, and standardization.
 
 ## High Signals
