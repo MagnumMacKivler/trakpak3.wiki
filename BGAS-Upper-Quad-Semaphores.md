@@ -14,7 +14,7 @@ The model name describes the colors the signals can display; `r` for Red, `l` fo
 
 Sequence name: `range`
 
-| Option | Color (BG1)* | Animation Cycle | Blade Style (BG2) | Skin |
+| Option | Color (BG1)* | Animation Cycle^ | Blade Style (BG2) | Skin |
 |-----|-----|-----|-----|----|
 | 0 | Off | 0.0 | Absolute/Home (Rectangular) | Red/White Blades (Yellow/Black Distant)
 | 1 | Red | 0.0 | Permissive/ABS (Pointed) | Yellow/Black Blades (CNW Green/Red/White Distant)
@@ -26,3 +26,5 @@ Sequence name: `range`
 | 7 | Flashing Green | 1.0 |
 
 *Follows the Trakpak3 [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement)
+
+^Animation Cycle is a floating point value describing where along the sequence the animation is at. For example, `0.0` is at the very beginning, `0.5` is halfway through, and `1.0` is at the end.
