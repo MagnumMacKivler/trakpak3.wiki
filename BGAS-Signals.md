@@ -6,6 +6,8 @@
 
 * [Color Light Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Color-Light-Signals)
 
+* [Type G (Tri-Light) Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Tri-light-Signals)
+
 * [Searchlight Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Searchlight-Signals)
 
 * PRR Position Light Signals
