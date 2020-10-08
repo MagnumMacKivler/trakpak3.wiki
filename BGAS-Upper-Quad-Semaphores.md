@@ -1,6 +1,6 @@
 [Back to Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Signals)
 
-Semaphores were the most common signals before the era of electric lighting, and remain a railroading icon. The upper quadrant variety represents the last few iterations of them. These particular ones are GRS Design A upper quadrant semaphores.
+Semaphores were the most common signals before the era of electric lighting, and remain an icon of railroading worldwide. The upper quadrant design is more modern than the lower quadrant design, and is regarded to be more fail-safe.
 
 ## High Signals
 
