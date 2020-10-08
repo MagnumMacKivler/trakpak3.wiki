@@ -10,27 +10,19 @@ Semaphores were the most common signals before the era of electric lighting, and
 
 The model name describes the colors the signals can display; `r` for Red, `l` for Lunar, `y` for Yellow, `g` for Green, and `x` for Any. If a model can't display a color (e.g. ryg.mdl attempting to show Lunar), it will default to Off.
 
-**Bodygroups and Skins:**
+**Bodygroups, Animation, and Skins:**
 
-| Option | Color (BG1)* | Blade Style (BG2) | Skin |
-|-----|-----|-----|-----|
-| 0 | Off | Absolute/Home (Rectangular) | Red/White Blades (Yellow/Black Distant)
-| 1 | Red | Permissive/ABS (Pointed) | Yellow/Black Blades (CNW Green/Red/White Distant)
-| 2 | Flashing Red | Distant (Fishtail) |
-| 3 | Lunar | Special (Rounded) |
-| 4 | Yellow |
-| 5 | Flashing Yellow |
-| 6 | Green |
-| 7 | Flashing Green |
+Sequence name: `range`
+
+| Option | Color (BG1)* | Animation Cycle | Blade Style (BG2) | Skin |
+|-----|-----|-----|-----|----|
+| 0 | Off | 0.0 | Absolute/Home (Rectangular) | Red/White Blades (Yellow/Black Distant)
+| 1 | Red | 0.0 | Permissive/ABS (Pointed) | Yellow/Black Blades (CNW Green/Red/White Distant)
+| 2 | Flashing Red | 0.0 | Distant (Fishtail) |
+| 3 | Lunar | 0.5 | Special (Rounded) |
+| 4 | Yellow | 0.5 |
+| 5 | Flashing Yellow | 0.5 |
+| 6 | Green | 1.0 |
+| 7 | Flashing Green | 1.0 |
 
 *Follows the Trakpak3 [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement)
-
-**Animation:**
-
-Sequence Name: `range`
-
-| Anim Cycle | Meaning | Appropriate Spectacle Colors |
-|---|---|---|
-| 0.0 | Horizontal (0°) | Red, Flashing Red |
-| 0.5 | Diagonal (45°) | Yellow, Flashing Yellow (ryg.mdl); or Lunar (rlg.mdl) |
-| 1.0 | Vertical (90°) | Green, Flashing Green |
