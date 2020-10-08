@@ -12,7 +12,7 @@
 
 * PRR Position Light Signals
 
-* Upper Quadrant Semaphore Signals
+* [Upper Quadrant Semaphore Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Upper-Quad-Semaphores)
 
 * Hall Disc (Banjo) Signals
 
