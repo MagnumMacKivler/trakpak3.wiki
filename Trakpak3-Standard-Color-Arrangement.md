@@ -12,3 +12,5 @@ Typically, these go into a bodygroup named "Color" in position #1:
 5. Flashing Yellow
 6. Green
 7. Flashing Green
+
+![Diagram showing the SCA](https://i.imgur.com/q5iIR64.png)
