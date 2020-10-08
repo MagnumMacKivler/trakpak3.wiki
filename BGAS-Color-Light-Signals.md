@@ -1,6 +1,6 @@
 [Back to Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Signals)
 
-Color Light signals are commonly used worldwide for their simplicity, robustness, and standardization.
+Color Light signals are commonly used worldwide for their simplicity, robustness, and standardization. See Also: [Tri-Light signals.](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Tri-light-Signals)
 
 ## High Signals
 
