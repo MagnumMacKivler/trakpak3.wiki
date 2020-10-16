@@ -9,3 +9,7 @@
 * [Switch Machines (Power Operated)](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Switch-Machines)
 
 * [Other](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Other-Switchstands)
+
+### Other
+
+[Switch Stand Orientation](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Switch-Stand-Orientation)
