@@ -13,3 +13,7 @@ Trakpak3 has a large variety of models with many nonstandard combinations for bo
 * Signage
 
 * MoW
+
+## Template Page
+
+[Template Page](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Template)
