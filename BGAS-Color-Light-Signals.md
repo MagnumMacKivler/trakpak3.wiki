@@ -14,7 +14,7 @@ Color Light signals are commonly used worldwide for their simplicity, robustness
 
 The model name describes the colors the signals can display; `r` for Red, `l` for Lunar, `y` for Yellow, `g` for Green, and `x` for Any. If a model can't display a color (e.g. ryg.mdl attempting to show Lunar), it will default to Off.
 
-**Bodygroups:**
+### Bodygroups:
 
 | Option | Color (BG1)* | Target/Baffles (BG2)
 |-----|-----|-----|
@@ -41,7 +41,7 @@ The dwarf signals use the same naming system as the above, but the Lens color bo
 
 The dwarf signals have an additional feature of being able to substitute Red (and Flashing Red) for Purple (And Flashing Purple).
 
-**Bodygroups and Skins:**
+### Bodygroups and Skins:
 
 | Option | Lens 1 (BG1)* | Lens 2 (BG2)* | Lens 3 (BG3)* | Lens 4 (BG4)* | Skin |
 |-----|-----|-----|-----|-----|-----|
