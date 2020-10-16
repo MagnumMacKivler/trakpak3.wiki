@@ -1,0 +1,28 @@
+[Back to Switch Stands](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Switch-Stands)
+
+Switch machines are found in interlockings (aka Control Points), stations, some yards, and out on the mainline, where remote control of switches is required.
+
+## GRS Model 5
+
+`models/trakpak3_us/switchstands/grs_model5_rh_right.mdl`
+
+`models/trakpak3_us/switchstands/grs_model5_rh_left.mdl`
+
+`models/trakpak3_us/switchstands/grs_model5_lh_right.mdl`
+
+`models/trakpak3_us/switchstands/grs_model5_lh_left.mdl`
+
+The GRS Model 5 series switch stands are some of the most common in North America. They come in 8 varieties (A through H) which support different features or were available in different time periods. The 5A through 5D were available from 1930 to 1988, and the 5E through 5H are available from 1988 to present, though they are currently sold by Alstom. Models with Internal Controllers are longer than those without Internal Controllers.
+
+### Bodygroups and Skins:
+
+| Option | Model 5 Variant (BG1) | Rod Covers (BG2) | Switch Position Indicator (BG3) | Ties (BG4) | Skin |
+|---|---|---|---|---|---|
+| 0 | 5A (Pre 1988, External Controller, No Lever) | None | No SPI | Wood | Smooth Silver |
+| 1 | 5B (Pre 1988, External Controller, With Lever) | Covers for A, C, E, G | SPI Off | Concrete | Weathered Silver |
+| 2 | 5C (Pre 1988, Internal Controller, No Lever) | Covers for B, D, F, H | SPI Normal | No Ties | Smooth Black |
+| 3 | 5D (Pre 1988, Internal Controller, With Lever) | - | SPI Reverse | - | Weathered Black |
+| 4 | 5E (Post 1988, External Controller, No Lever) |
+| 5 | 5F (Post 1988, External Controller, With Lever) |
+| 6 | 5G (Post 1988, Internal Controller, No Lever) |
+| 7 | 5H (Post 1988, External Controller, With Lever) |
