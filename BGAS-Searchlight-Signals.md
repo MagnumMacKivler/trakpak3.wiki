@@ -8,7 +8,7 @@ Searchlight signals are common in North America and can occasionally be found ov
 
 The single model for a high Searchlight signal can display all four aspects, although you should take care to ensure that the model in-game only uses three of them for technical accuracy.
 
-**Bodygroups:**
+### Bodygroups:
 
 | Option | Color (BG1)* | Target (BG2) |
 |---|---|---|
