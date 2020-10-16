@@ -14,6 +14,8 @@ Switch machines are found in interlockings (aka Control Points), stations, some 
 
 The GRS Model 5 series switch stands are some of the most common in North America. They come in 8 varieties (A through H) which support different features or were available in different time periods. The 5A through 5D were available from 1930 to 1988, and the 5E through 5H are available from 1988 to present, though they are currently sold by Alstom. Models with Internal Controllers are longer than those without Internal Controllers.
 
+These switch machines are named _left and _right depending on which way the switch will go when thrown to the Reverse position. In Hammer, the Top-Down 2D view should show a small chevron that indicates the throw direction. Unlike hand-throw switch stands, there are _lh and _rh versions of this model (lefthand and righthand relative to the facing direction of the switch).
+
 ### Bodygroups and Skins:
 
 | Option | Model 5 Variant (BG1) | Rod Covers (BG2) | Switch Position Indicator (BG3) | Ties (BG4) | Case Material (Skin) |
