@@ -10,7 +10,7 @@ Semaphores were the most common signals before the era of electric lighting, and
 
 The model name describes the colors the signals can display; `r` for Red, `l` for Lunar, `y` for Yellow, `g` for Green, and `x` for Any. If a model can't display a color (e.g. ryg.mdl attempting to show Lunar), it will default to Off.
 
-**Bodygroups, Animation, and Skins:**
+## Bodygroups, Animation, and Skins:
 
 Sequence name: `range`
 
