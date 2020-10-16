@@ -28,7 +28,7 @@ A generic interlocking tower lever that functions well for any short-throw lever
 
 | Sequence | Description |
 |---|---|
-| idle | Alias of idle_closed |
+| idle | Alias of idle_close |
 | idle_close | Lever stays in NORMAL position. |
 | idle_open | Lever stays in REVERSE position. |
 | throw_open | Lever moves from NORMAL to REVERSE. |
