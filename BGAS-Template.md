@@ -10,7 +10,7 @@ General description about the models found in here.
 
 Extra detail about the purpose, features, or naming scheme.
 
-**Bodygroups, Animations, and Skins:**
+### Bodygroups, Animations, and Skins:
 
 Animation Cycle: `idle`
 
