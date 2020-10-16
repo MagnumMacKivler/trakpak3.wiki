@@ -8,7 +8,7 @@ Trakpak3 has a large variety of models with many nonstandard combinations for bo
 
 * [Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Signals)
 
-* Switch Stands
+* [Switch Stands[(https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Switch-Stands)
 
 * Signage
 
