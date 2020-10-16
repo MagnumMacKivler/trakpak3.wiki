@@ -22,7 +22,7 @@ Type G signals, also known as "Tri-Lights", are a functionally identical alterna
 
 The model name describes the colors the signals can display; `r` for Red, `l` for Lunar, `y` for Yellow, `g` for Green, and `x` for Any. If a model can't display a color (e.g. ryg.mdl attempting to show Lunar), it will default to Off.
 
-**Bodygroups:**
+### Bodygroups:
 
 | Option | Color (BG1)* | Disable Target (BG2) | Housing/Backing (BG3) |
 |-----|-----|-----|----|
