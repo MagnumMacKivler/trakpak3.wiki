@@ -8,4 +8,4 @@
 
 * Switch Machines (Power Operated)
 
-* Other
+* [Other](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Other-Switchstands)
