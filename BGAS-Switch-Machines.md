@@ -16,7 +16,7 @@ The GRS Model 5 series switch stands are some of the most common in North Americ
 
 ### Bodygroups and Skins:
 
-| Option | Model 5 Variant (BG1) | Rod Covers (BG2) | Switch Position Indicator (BG3) | Ties (BG4) | Skin |
+| Option | Model 5 Variant (BG1) | Rod Covers (BG2) | Switch Position Indicator (BG3) | Ties (BG4) | Case Material (Skin) |
 |---|---|---|---|---|---|
 | 0 | 5A (Pre 1988, External Controller, No Lever) | None | No SPI | Wood | Smooth Silver |
 | 1 | 5B (Pre 1988, External Controller, With Lever) | Covers for A, C, E, G | SPI Off | Concrete | Weathered Silver |
@@ -26,3 +26,15 @@ The GRS Model 5 series switch stands are some of the most common in North Americ
 | 5 | 5F (Post 1988, External Controller, With Lever) |
 | 6 | 5G (Post 1988, Internal Controller, No Lever) |
 | 7 | 5H (Post 1988, External Controller, With Lever) |
+
+### Model Animations
+
+| Sequence | Description |
+|---|---|
+| idle | Alias of idle_close |
+| idle_close | Lever stays in NORMAL position. |
+| idle_open | Lever stays in REVERSE position. |
+| throw_open | Lever moves from NORMAL to REVERSE. |
+| throw_close | Lever moves from REVERSE to NORMAL. |
+
+All switch stands should have this animation setup.
