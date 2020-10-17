@@ -137,7 +137,10 @@ Now, repeat the process for all the other Rules in the `Rule Name` list. If you 
 
 ![Imgur](https://i.imgur.com/Z5QPxRS.png)
 
-Note that some Rules may be identical for the same Signal Type. For example, "Stop" and "Stop and Proceed" will both show up as three reds - The "Stop and Proceed" signals are discernible by the number plate affixed to the signal mast, which indicates a permissive signal. We have already partially added provisions for that by adding the "abs" tag; we will finish that later on.
+A few things to note:
+
+* Some Rules may be identical for the same Signal Type. For example, "Stop" and "Stop and Proceed" will both show up as three reds - The "Stop and Proceed" signals are discernible by the number plate affixed to the signal mast, which indicates a permissive signal. We have already partially added provisions for that by adding the "abs" tag; we will finish that later on.
+* A Signal Type does not need to be able to display every single aspect. Dwarf signals, for example, sometimes cannot display full speed aspects. It's possible to add checks for that using Tags later on.
 
 ### Upper Quadrant Semaphore
 
@@ -153,3 +156,7 @@ Now, let's configure the semaphores. You'll also want to change the preview mode
 | Red | Horizontal | 0 |
 | Yellow | Diagonal | 0.5 |
 | Green | Vertical | 1 |
+
+5. Repeat the process for the rest of the rules as needed.
+
+![Imgur](https://i.imgur.com/NvgKU4b.png)
