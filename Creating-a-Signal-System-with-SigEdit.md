@@ -245,10 +245,20 @@ Some last thoughts before we leave the Logic Editor:
 * There is no way to move nodes, except by deleting and manually re-making them.
 * Different signal systems may use different Signal Parameters. A route signaling system, for example, would use the "Route Diverging" parameter instead of "Route Speed".
 * You should try to avoid using the "Next Signal Rule" parameter whenever possible. Because signal rules are referenced by name, this may result in incompatibilities with other systems.
+* You can collapse and expand nodes to keep the workspace cleaner while you're working on the Logic Function.
 
 The Logic Editor is one of the most complex parts of making a signal system; keep practicing, and eventually you'll become a pro at it.
 
 # Signal Simulator
 
+By this point, your custom signal system should be ready to use in a map! The last part to this tutorial will show you how to test everything without needing to set up a map to do it. Use the tabs at the top to navigate to the `Signal Simulator` window.
 
+![Imgur](https://i.imgur.com/BbSqTA0.png)
 
+The Signal Simulator allows you to combine every set of conditions at your disposal and see how the signal will respond. As in the Signal Interpretations window, there are configurable preview models for you to set. On the left, you have the "Local" signal, and all the track conditions that apply to it; on the right, you have the "Next" signal, whose only job is to provide Rule and Route Speed info for the Local signal to process.
+
+Additionally, the text in the bottom-center will indicate if your Logic Function is valid or not.
+
+Have fun trying out different signal combinations and playing with your new system!
+
+![Imgur](https://i.imgur.com/rbwo5wS.png)
