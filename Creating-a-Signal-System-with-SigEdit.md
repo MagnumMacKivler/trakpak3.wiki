@@ -1,7 +1,25 @@
-## (WIP)
 [Back to In-Game Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Ingame)
 
 In this tutorial, we'll walk through how to create a simple signaling system using SigEdit, Trakpak3's in-game signal system editor.
+
+# Table of Contents
+
+[Getting Started](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#create-a-new-signal-system)
+
+[Create a New Signal System](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#create-a-new-signal-system)
+
+[Create a Save](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#create-a-save)
+
+[Define Rules](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#define-rules)
+
+[Define Signal Types and Tags](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#defining-signal-types-and-tags)
+
+[Signal Interpretations](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#signal-interpretations)
+
+[Logic Editor](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#logic-editor)
+
+[Signal Simulator](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#signal-simulator)
+
 
 # Getting Started
 
@@ -187,6 +205,12 @@ Conditionals are the backbone of the Logic Editor. Conditionals can check Signal
 * Next Signal Rule. The next signal after this one (if one exists) may be showing one of the defined rules for this system.
 * Next Signal Speed. The next signal after this one (if one exists) will have a defined speed limit associated with it. Each speed has a numeric value, and it is possible to compare them like any numbers.
 * CTC State. Dispatchers can issue commands to signals by setting their CTC state, which can be HOLD, ALLOW (Includes ONCE), or FORCE.
+
+Additionally, the Logic Function is capable of processing Tags. Signals are given tags in Hammer by the mapper and give extra information to help choose a rule to display. In our example, we have three tags:
+
+* `abs` will be used to designate a signal as an ABS (permissive) signal, which will display Stop and Proceed instead of Stop.
+* `medium` will be used to force a signal to show MEDIUM (or lower) speed aspects.
+* `adv` will be used to allow the signal to show Advance Approach if the next signal is Approach. This tag should only be placed on signals with two or three heads; if there's only one head, this signal would just look like Approach.
 
 Let's start by setting the first conditional. Conditionals that are evaluated first have priority over ones that are done later. We're going to want the first conditional to be true in the most restrictive circumstances: If the Dispatcher wants to hold a train, if the track ahead is occupied, or if the route speed requires you to stop (this shouldn't normally be possible, but just in case).
 
