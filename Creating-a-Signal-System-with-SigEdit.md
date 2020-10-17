@@ -20,6 +20,8 @@ In this tutorial, we'll walk through how to create a simple signaling system usi
 
 [Signal Simulator](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#signal-simulator)
 
+[Usage in Maps](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit#usage-in-maps)
+
 
 # Getting Started
 
@@ -294,3 +296,13 @@ Additionally, the text in the bottom-center will indicate if your Logic Function
 Have fun trying out different signal combinations and playing with your new system!
 
 ![Imgur](https://i.imgur.com/rbwo5wS.png)
+
+# Usage in Maps
+
+To allow this signal system to be used in a map:
+
+1. Create a new folder in `addons/<your addon>/lua/trakpak3/signalsystems/` that shares your mapname. If your map name is `gm_example` then the folder should be called `addons/<your addon>/lua/trakpak3/signalsystems/gm_example/`.
+2. Copy the signal system's .txt file from `data/trakpak3/signalsystems/` to the new folder you made in step 1.
+3. Change the file's extension to `.lua`.
+
+For a tutorial on how to set up the signals in Hammer, see the [Hammer Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Hammer) section.
