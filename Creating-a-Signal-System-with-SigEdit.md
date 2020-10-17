@@ -157,6 +157,10 @@ Now, let's configure the semaphores. You'll also want to change the preview mode
 | Yellow | Diagonal | 0.5 |
 | Green | Vertical | 1 |
 
+Animation Cycle is a normalized (0 to 1) value representing how far along the animation sequence the model should be at. 0 is at the very start, 1 is at the very end, and intermediate values are partway through (0.5 is halfway through, etc). All animated signals use the same animation sequence (named "range") for consistency.
+
 5. Repeat the process for the rest of the rules as needed.
 
 ![Imgur](https://i.imgur.com/NvgKU4b.png)
+
+And don't forget to save!
