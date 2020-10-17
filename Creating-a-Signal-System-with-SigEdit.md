@@ -104,3 +104,52 @@ Tags are additional information that the mapper can assign to a signal to give i
 Don't forget to save!
 
 ![Imgur](https://i.imgur.com/7I59bvY.png)
+
+# Signal Interpretations
+
+Use the tabs at the top to navigate to the `Signal Interpretations` window. Here we see a list of the rules and a list of the signal types we defined earlier, some fields for bodygroups, skins, and animation cycles, and three signal models which are rendered on the right.
+
+The Signal Interpretations window is used to define how each Signal Type expresses each rule. For example, a color light signal will use bodygroups to show the colors red, yellow, and green. A semaphore, however, will use a combination of bodygroups and animation cycle!
+
+![Imgur](https://i.imgur.com/GaCQH42.png)
+
+## Setting the Preview Models
+
+The three signal models on the right will be used to display a preview of the signal aspects. Before we start, be sure to pick a set of models that suit the Signal Type being worked on. To change the preview models, simply paste the model path into the text box and press Enter. The slider can be used to zoom in and out if necessary.
+
+Since we will be starting with the color light Signal Type (cl_high), the default models should be okay for now.
+
+## Configuring the Signal Type
+
+### Color Light
+
+To start, let's configure the color light Signal Type (cl_high).
+
+1. Select "cl_high" in the `Signal Types` list.
+2. Select "Stop" in the `Rule Name` list.
+3. Pull up our [D&H Signal Aspect Chart](https://railroadsignals.us/rulebooks/dh/index.htm) from earlier and examine the box for the Stop aspect. As expected, Stop is shown with all red signals.
+4. In each `Bodygroups` field, type "1".
+5. Press `Apply to Selected`. You should now notice each preview model turn on and show a red light.
+
+You have successfully configured the Signal Type cl_high's aspect for Stop. Whenever a signal with the cl_high Signal Type is ordered to show a Stop signal, this is what it will look like.
+
+Now, repeat the process for all the other Rules in the `Rule Name` list. If you don't know what bodygroup to choose to replicate a certain color, you can always consult the [Bodygroup, Animation, and Skin (BGAS) guides](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Signals) for the signal models chosen. Additionally, you can Copy and Paste a bodygroup setup using the `Copy Data` and `Paste into Selected` buttons.
+
+![Imgur](https://i.imgur.com/Z5QPxRS.png)
+
+Note that some Rules may be identical for the same Signal Type. For example, "Stop" and "Stop and Proceed" will both show up as three reds - The "Stop and Proceed" signals are discernible by the number plate affixed to the signal mast, which indicates a permissive signal. We have already partially added provisions for that by adding the "abs" tag; we will finish that later on.
+
+### Upper Quadrant Semaphore
+
+Now, let's configure the semaphores. You'll also want to change the preview models: paste `models/trakpak3_us/signals/semaphore_uq/ryg.mdl` into each of the text boxes and press Enter to change the model to a semaphore.
+
+1. Select "uq_high" in the `Signal Types` list.
+2. Select "Stop" in the `Rule Name` list.
+3. The colors for the semaphores in this case will be identical to the color light colors, so just copy the values over. If you want, you can hop back and forth between the "cl_high" and "uq_high" and use the Copy/Paste functions to make the job quicker.
+4. Add the Animation Cycle value for each position:
+
+| Lens Color | Blade Position | Cycle Value |
+|---|---|---|
+| Red | Horizontal | 0 |
+| Yellow | Diagonal | 0.5 |
+| Green | Vertical | 1 |
