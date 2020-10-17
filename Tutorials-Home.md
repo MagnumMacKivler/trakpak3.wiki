@@ -2,4 +2,4 @@
 
 * Hammer
 * John Henry
-* In-Game Setup
+* [In-Game Setup](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Ingame)
