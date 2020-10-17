@@ -230,19 +230,21 @@ Now for the full speed aspects.
 2. Add an aspect return for "Approach" to the sixth conditional's "THEN" node.
 3. Add a seventh conditional to the sixth conditional's "ELSE" node. Set the conditional to check if the Next Signal Speed is Equal to MEDIUM.
 4. Add an aspect return for "Approach Medium" to the seventh conditional's "THEN" node.
-5. Add an eighth conditional to the seventh conditional's "ELSE" node. Set the conditional to check if the signal has the "adv" tag.
+5. Add an eighth conditional to the seventh conditional's "ELSE" node. Set the conditional to check if the signal has the "adv" tag and the Next Signal Rule is "Approach".
 6. Add an aspect return for "Advance Approach" to the eighth conditional's "THEN" node.
 7. Add an aspect return for "Clear" to the eighth conditional's "ELSE" node.
 
 When all is said and done, every single THEN and ELSE node should have something attached to it.
 
-![Imgur](https://i.imgur.com/HcbeWQS.png)
+![Imgur](https://i.imgur.com/FN3czTC.png)
 
 Once your logic function is complete, press the `Write Logic Function` button to compile this code, and of course, save.
 
 Some last thoughts before we leave the Logic Editor:
 * This signal system does not have any Restricting aspects, nor any way to show Stop and Proceed except by using a number plate. As a result, there's no safe way to allow the CTC FORCE function to be used. Normally, the very first conditional should check if CTC State is "FORCE" and prescribe a Restricting aspect accordingly; the Hold/Stop aspects normally come after that.
 * There is no way to move nodes, except by deleting and manually re-making them.
+* Different signal systems may use different Signal Parameters. A route signaling system, for example, would use the "Route Diverging" parameter instead of "Route Speed".
+* You should try to avoid using the "Next Signal Rule" parameter whenever possible. Because signal rules are referenced by name, this may result in incompatibilities with other systems.
 
 The Logic Editor is one of the most complex parts of making a signal system; keep practicing, and eventually you'll become a pro at it.
 
