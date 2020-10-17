@@ -180,6 +180,14 @@ SigEdit's Logic Editor uses a Tree/Node system to show the nested conditionals i
 * THEN/ELSE. These are placed automatically and attached to a Conditional node.
 * Rule Return. These are attached to a Then or Else node. When the logic reaches one of these, the signal will display the associated Rule.
 
+Conditionals are the backbone of the Logic Editor. Conditionals can check Signal Parameters and Tags, and allow for simple AND/OR logic to join them. The Signal Parameters available are:
+* Track Occupancy. The signal block governed by this signal (if one exists) is either OCCUPIED or CLEAR.
+* Route Diverging. The switches governed by this signal (if any exist) are either set up for a DIVERGING or MAIN path.
+* Route Speed. The switches governed by this signal (if any exist) have a defined maximum speed at which trains are allowed to pass through them. Each speed has a numeric value, and it is possible to compare them like any numbers.
+* Next Signal Rule. The next signal after this one (if one exists) may be showing one of the defined rules for this system.
+* Next Signal Speed. The next signal after this one (if one exists) will have a defined speed limit associated with it. Each speed has a numeric value, and it is possible to compare them like any numbers.
+* CTC State. Dispatchers can issue commands to signals by setting their CTC state, which can be HOLD, ALLOW (Includes ONCE), or FORCE.
+
 Let's start by setting the first conditional. Conditionals that are evaluated first have priority over ones that are done later. We're going to want the first conditional to be true in the most restrictive circumstances: If the Dispatcher wants to hold a train, if the track ahead is occupied, or if the route speed requires you to stop (this shouldn't normally be possible, but just in case).
 
 1. Select the first conditional node.
