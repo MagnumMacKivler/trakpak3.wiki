@@ -99,11 +99,11 @@ Tags are additional information that the mapper can assign to a signal to give i
 
 1. In the Tag Name box, type the name of the tag you wish to add. For our example, type "abs". This will be used to make automatic block signals display Stop and Proceed instead of Stop.
 2. Press `Add Tag`. The tag should now appear in the list on the right.
-3. Repeat steps 1 & 2 for all the tags your system will support. For our example, add a second tag "medium". This will be used to limit signals to medium speed indications.
+3. Repeat steps 1 & 2 for all the tags your system will support. For our example, add a second tag "medium", and a third tag "adv". These will be used to limit signals to medium speed indications, and to allow use of a special indication later on.
 
 Don't forget to save!
 
-![Imgur](https://i.imgur.com/7I59bvY.png)
+![Imgur](https://i.imgur.com/d2Dlkzr.png)
 
 # Signal Interpretations
 
@@ -164,3 +164,89 @@ Animation Cycle is a normalized (0 to 1) value representing how far along the an
 ![Imgur](https://i.imgur.com/NvgKU4b.png)
 
 And don't forget to save!
+
+# Logic Editor
+
+Now that you've set up all the Rules, Signal Types, and Tags, it's time to make the Logic Function. The Logic Function is a series of Conditionals (If-Then-Else statements) that evaluate track conditions, other signals, tags, and other controls to calculate which Rule the signal should show.
+
+Use the tabs to navigate to the `Logic Editor` window.
+
+![Imgur](https://i.imgur.com/AtfgdfL.png)
+
+SigEdit's Logic Editor uses a Tree/Node system to show the nested conditionals in an intuitive way. There are four types of nodes in the Logic Editor:
+
+* START. There is only one of these, and you cannot place or remove it.
+* IF (Conditional). These nodes will evaluate a set of conditions and continue on to a Then node (if the condition is true) or an Else node (if the condition is false).
+* THEN/ELSE. These are placed automatically and attached to a Conditional node.
+* Rule Return. These are attached to a Then or Else node. When the logic reaches one of these, the signal will display the associated Rule.
+
+Let's start by setting the first conditional. Conditionals that are evaluated first have priority over ones that are done later. We're going to want the first conditional to be true in the most restrictive circumstances: If the Dispatcher wants to hold a train, if the track ahead is occupied, or if the route speed requires you to stop (this shouldn't normally be possible, but just in case).
+
+1. Select the first conditional node.
+2. Select "CTC State" in the `Signal Parameters` list. Select "Is" and "HOLD" in the dropdown boxes below it.
+3. Press the `Add Parameter` button.
+4. Press the `Add OR` button.
+5. Select "Track Occupancy" in the `Signal Parameters` list. Select "Is" and "OCCUPIED" in the dropdown boxes below it.
+6. Press the `Add Parameter` button.
+7. Press the `Add OR` button.
+8. Select "Route Speed" in the `Signal Parameters` list. Select "Equals" and "STOP/DANGER" in the dropdown boxes below it.
+9. Press the `Add Parameter` button.
+
+The conditional node should read "IF ( CTC == HOLD ) or ( OCCUPIED ) or ( SPEED == STOP/DANGER )". If you made a mistake setting the conditional, press the `Clear Condition` button to reset the conditional and start over.
+
+Now let's add another conditional to let the signal pick between the absolute Stop and the permissive Stop and Proceed. To do this, we will need to check for the presence of the "abs" tag.
+
+1. Select the first conditional's "THEN" node.
+2. Press the `Add Conditional (IF-THEN-ELSE)` button.
+3. Select the new conditional node.
+4. Select the "abs" tag in the `Signal Tags` list.
+5. Press the `Add Tag True` button.
+
+The conditional node should read "IF ( TAGS.abs )". If the signal has the "abs" tag (which stands for Automatic Block Signal), we want it to show a Stop and Proceed aspect instead of a Stop aspect.
+
+1. Select the second conditional's "THEN" node.
+2. Select "Stop and Proceed" in the `Rule Name` box.
+3. Press the `Add Rule Return` button.
+4. Select the second conditional's "ELSE" node.
+5. Select "Stop" in the `Rule Name` box.
+6. Press the `Add Rule Return` button.
+
+![Imgur](https://i.imgur.com/VYebzfW.png)
+
+That takes care of all possibilities for the most restrictive track conditions. Now, we add the logic for the less and less restrictive track conditions. Because this is a speed signaling system, the logic function should process the lower speeds first and go up from there. Now that you have the basics of node addition down, I'm going to show the steps at a higher level.
+
+1. Add a third conditional to the first conditional's "ELSE" node. Set the conditional to check if the Route Speed is Equal to MEDIUM or the signal has the "Medium" tag.
+2. Add a fourth conditional to the third conditional's "THEN" node. Set the conditional to check if the Next Signal Speed is Less Than MEDIUM.
+3. Add an aspect return for "Medium Approach" to the fourth conditional's "THEN" node.
+4. Add a fifth conditional to the fourth conditional's "ELSE" node. Set the conditional to check if the Next Signal Speed is Equal to MEDIUM.
+5. Add an aspect return for "Medium Approach Medium" to the fifth conditional's "THEN" node.
+6. Add an aspect return for "Medium Clear" to the fifth conditional's "ELSE" node.
+
+![Imgur](https://i.imgur.com/9ycoamK.png)
+
+Now for the full speed aspects.
+
+1. Add a sixth conditional to the second conditional's "ELSE" node. Set the conditional to check if the Next Signal Speed is Less Than MEDIUM.
+2. Add an aspect return for "Approach" to the sixth conditional's "THEN" node.
+3. Add a seventh conditional to the sixth conditional's "ELSE" node. Set the conditional to check if the Next Signal Speed is Equal to MEDIUM.
+4. Add an aspect return for "Approach Medium" to the seventh conditional's "THEN" node.
+5. Add an eighth conditional to the seventh conditional's "ELSE" node. Set the conditional to check if the signal has the "adv" tag.
+6. Add an aspect return for "Advance Approach" to the eighth conditional's "THEN" node.
+7. Add an aspect return for "Clear" to the eighth conditional's "ELSE" node.
+
+When all is said and done, every single THEN and ELSE node should have something attached to it.
+
+![Imgur](https://i.imgur.com/HcbeWQS.png)
+
+Once your logic function is complete, press the `Write Logic Function` button to compile this code, and of course, save.
+
+Some last thoughts before we leave the Logic Editor:
+* This signal system does not have any Restricting aspects, nor any way to show Stop and Proceed except by using a number plate. As a result, there's no safe way to allow the CTC FORCE function to be used. Normally, the very first conditional should check if CTC State is "FORCE" and prescribe a Restricting aspect accordingly; the Hold/Stop aspects normally come after that.
+* There is no way to move nodes, except by deleting and manually re-making them.
+
+The Logic Editor is one of the most complex parts of making a signal system; keep practicing, and eventually you'll become a pro at it.
+
+# Signal Simulator
+
+
+
