@@ -117,22 +117,22 @@ Orbitals are optional on the CPL dwarf signals - if an indication above Slow spe
 Unlike the High signals, dwarf orbitals have an "upper" and a "lower" variant due to the design of the signal. 
 
 ### Upper:
-`models/trakpak3_us/signals/colorpositionlight/upper_orbital_ooo.mdl`
+`models/trakpak3_us/signals/colorpositiondwarf/upper_orbital_ooo.mdl`
 
-`models/trakpak3_us/signals/colorpositionlight/upper_oorbital_oox.mdl`
+`models/trakpak3_us/signals/colorpositiondwarf/upper_oorbital_oox.mdl`
 
-`models/trakpak3_us/signals/colorpositionlight/upper_oorbital_xoo.mdl`
+`models/trakpak3_us/signals/colorpositiondwarf/upper_oorbital_xoo.mdl`
 
-`models/trakpak3_us/signals/colorpositionlight/upper_oorbital_xox.mdl`
+`models/trakpak3_us/signals/colorpositiondwarf/upper_oorbital_xox.mdl`
 
 ### Lower:
-`models/trakpak3_us/signals/colorpositionlight/lower_orbital_ooo.mdl`
+`models/trakpak3_us/signals/colorpositiondwarf/lower_orbital_ooo.mdl`
 
-`models/trakpak3_us/signals/colorpositionlight/lower_oorbital_oox.mdl`
+`models/trakpak3_us/signals/colorpositiondwarf/lower_oorbital_oox.mdl`
 
-`models/trakpak3_us/signals/colorpositionlight/lower_oorbital_xoo.mdl`
+`models/trakpak3_us/signals/colorpositiondwarf/lower_oorbital_xoo.mdl`
 
-`models/trakpak3_us/signals/colorpositionlight/lower_oorbital_xox.mdl`
+`models/trakpak3_us/signals/colorpositiondwarf/lower_oorbital_xox.mdl`
 
 The model name describes the indications the signals can display. An "O" indicates that, when viewed from the lit side when read respectively, that that orbital is capable of being lit on that model. An X indicates that orbital is not present. `orbital_xoo.mdl` for example can display the center and rightmost orbital but lacks a left orbital. Attempting to light an orbital the head is not equipped with will default to "Off". 
 
