@@ -2,7 +2,8 @@
 
 Color Position Lights, known as CPLs, were largely unique to the Baltimore and Ohio. 
 In contrast with Position- or Position-Color lights, they utilized a main head that generally displayed block occupancy and "orbital" lamps to indicate route speed. 
-These signals were known as "Style G", not to be confused with ["Type G"](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Tri-light-Signals) signals 
+These signals were known as "Style G", not to be confused with ["Type G"](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Tri-light-Signals) signals.
+ 
 As they feature orbitals, their operation is slightly less intuitive and parts of the signal system do not follow [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement). 
 
 
