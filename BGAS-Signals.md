@@ -10,6 +10,8 @@
 
 * [Searchlight Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Searchlight-Signals)
 
+* [B&O Color Position Light Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Color-Position-Light)
+
 * PRR Position Light Signals
 
 * [Upper Quadrant Semaphore Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Upper-Quad-Semaphores)
