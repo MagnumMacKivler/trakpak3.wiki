@@ -4,7 +4,7 @@ Color Position Lights, known as CPLs, were largely unique to the Baltimore and O
 In contrast with Position- or Position-Color lights, they utilized a main head that generally displayed block occupancy and "orbital" lamps to indicate route speed. 
 These signals were known as "Style G", not to be confused with ["Type G"](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Tri-light-Signals) signals.
  
-As they feature orbitals, their operation is slightly less intuitive and parts of the signal system do not follow [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement). 
+As they feature orbitals, their operation is slightly less intuitive, and certain parts of the signal system do not follow [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement). 
 
 
 ## High Signals - Main Head 
@@ -45,7 +45,7 @@ The model name describes the colors the signals can display; `r` for Red, `l` fo
 
 ## High Signals - Orbitals
 
-The majority of mainline high-mounts had both top and bottom mount orbitals. For the High signals, the orbital prop is position agnostic; that is, the same prop group ("orbital_*") is used for both the top and bottom orbital racks and it is up to the mapper to assign them as such. Orbitals are not strictly required - however as per B&O and CSX signal codes, this only allows the signal to display Slow speed. 
+The majority of mainline high-mounts had both top and bottom mount orbitals. For the High signals, the orbital prop is position-agnostic; that is, the same prop group ("orbital_*") is used for both the top and bottom orbital racks and it is up to the mapper to assign them as such. Orbitals are only required for signals that can show indications greater than slow speed, per B&O and CSX signal codes. 
 
 `models/trakpak3_us/signals/colorpositionlight/orbital_ooo.mdl`
 
@@ -96,7 +96,7 @@ The dwarf signals, in contrast, are more complex to assemble; if you are not goi
 
 The model name describes the colors the signals can display; `r` for Red, `l` for Lunar, `y` for Yellow, `g` for Green, and `x` for Fixed Aspect. If a model can't display a color (e.g. ryg.mdl attempting to show Lunar), it will default to Off.
 
-| Option | Color (BG1)* | Upper Orbital Blank  (BG2) | Lower Orbital Blank  (BG3) | Base Fixture (BG4) |
+| Option | Color (BG1)* | Upper Orbital Blank  (BG2) | Lower Orbital Blank  (BG3) | Base Fixture (BG4)^ |
 |-------|-------|-------|-------|-------|
 | 0 | Off | Top of main not blanked | Base orbital not blanked | Base mount equipped |
 | 1 | Red | Top of main Blanked | Base orbital blanked | Base mount removed |
@@ -109,7 +109,7 @@ The model name describes the colors the signals can display; `r` for Red, `l` fo
 
 *Follows the Trakpak3 [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement)
 
-^If you set the Base Fixture to removed, Lower Orbital Blank (BG3) shall remain not blanked. 
+^If you set the Base Fixture (BG4) to "removed" (1), Lower Orbital Blank (BG3) must be "not blanked" (0). 
 
 ## Dwarf Signals - Orbitals
 
@@ -151,8 +151,8 @@ Bodygroups for both sets are identical.
 
 ## Dwarf Signals - Assembly
 
-By design both the upper and lower assemblies and the main body, when assembled properly, will all have the same exact origin. This is to facilitate installation at any angle and position. Assembly in Hammer is hopefully straightforward. Select orbitals as the mount requires, line up the origins of the three (or less if used) models, and treat the assembly as one unit - any rotations done must be the exact same to prevent seams showing up. This can be facilitiated by use of `CTRL + M` and then typing in the desired rotation in the Z box, or just ensuring you only rotate all models at the same time.
+By design both the upper and lower assemblies and the main body, when assembled properly, will all have the same exact origin. This is to facilitate installation at any angle and position. Assembly in Hammer is straightforward: select orbitals as the mount requires, line up the origins of the three (or fewer, if used) models, and treat the assembly as one unit - any rotations done must be the exact same to prevent seams showing up. This can be facilitated by use of Hammer's Transform Tool (`CTRL + M`) and then typing in the desired rotation in the Z box, or just by ensuring you rotate all models at the same time.
 
-Rotation in all planes should be supported however only rotation on the Z axis has been tested. 
+Rotation in all planes should be supported, however only rotation on the Z axis has been tested. 
 
 [Back to Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Guides-Home)
