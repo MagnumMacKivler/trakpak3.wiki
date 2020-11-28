@@ -22,3 +22,26 @@ The single model for a high Searchlight signal can display all four aspects, alt
 | 7 | Flashing Green |
 
 *Follows the Trakpak3 [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement)
+
+## Dwarf Signals
+
+`models/trakpak3_us/signals/searchlight/dwarf_searchlight_1x.mdl`
+
+`models/trakpak3_us/signals/searchlight/dwarf_searchlight_2x.mdl`
+
+Dwarf searchlight signals come in one-headed and two-headed variants.
+
+### Bodygroups:
+
+| Option | Color Bottom (BG1)* | Color Top (BG2)* | Skin |
+|---|---|---|---|
+| 0 | Off | Off | "Red" is Red |
+| 1 | Red | Red | "Red" is Purple |
+| 2 | Flashing Red | Flashing Red |
+| 3 | Lunar | Lunar |
+| 4 | Yellow | Yellow |
+| 5 | Flashing Yellow | Flashing Yellow |
+| 6 | Green | Green |
+| 7 | Flashing Green | Flashing Green |
+
+*Follows the Trakpak3 [Standard Color Arrangement (SCA)](https://github.com/MagnumMacKivler/trakpak3/wiki/Trakpak3-Standard-Color-Arrangement)
