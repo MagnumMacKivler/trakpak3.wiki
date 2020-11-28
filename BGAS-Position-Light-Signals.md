@@ -111,7 +111,76 @@ All PL4 signal models behave identically.
 
 `models/trakpak3_us/signals/positionlight/pl5_full_redeye.mdl`
 
-Pedestal signals come in regular and red-eye variants.
+Pedestal signals come in regular and red-eye variants. Unlike the PL3/4 models, the PL5's bodygroups correspond to specific signal rules in the PRR/PC/CR rulebooks.
+
+### Bodygroups and Skins
+
+| Option | Rule (BG1) | Housing Shape (BG2) | Skin |
+| --- | --- | --- | --- |
+| 0 | Off | Rounded | White Lenses |
+| 1 | Stop | Square | Red Lenses |
+| 2 | Stop and Proceed |
+| 3 | Restricting |
+| 4 | Permissive Block |
+| 5 | Slow Approach |
+| 6 | Slow Clear |
+| 7 | Caution |
+| 8 | Approach |
+| 9 | Approach Slow |
+| 10 | Medium Approach |
+| 11 | Medium Clear |
+| 12 | Approach Medium |
+| 13 | Limited Clear |
+| 14 | Approach Limited |
+| 15 | Clear |
+| 16 | Clear Block |
+
+## Chicago Union Station Signals (Domino)
+
+`models/trakpak3_us/signals/positionlight/domino.mdl`
+
+There is only one model for the low-clearance "Domino" signal, but similar to the PL5 above, the bodygroups correspond with specific rules.
 
 ### Bodygroups
 
+| Option | Aspect (BG1) |
+| --- | --- |
+| 0 | Off |
+| 1 | Stop |
+| 2 | Stop and Proceed |
+| 3 | Restricting |
+| 4 | Permissive Block |
+| 5 | Slow Approach |
+| 6 | Approach |
+| 7 | Medium Approach |
+| 8 | Medium Clear |
+| 9 | Limited Clear |
+| 10 | Clear |
+
+## Northumberland Signals (Teardrop)
+
+`models/trakpak3_us/signals/positionlight/teardrop_full.mdl`
+
+There is only one model for the fully-fledged low-clearance "Teardrop" model, but similar to the PL5 above, the bodygroups correspond with specific rules. Unlike the Domino signal, this model's bodygroups line up with those of the PL5, except No. 6 (Slow Clear), which this signal cannot display.
+
+### Bodygroups
+
+| Option | Rule (BG1) |
+| --- | --- |
+| 0 | Off |
+| 1 | Stop |
+| 2 | Stop and Proceed |
+| 3 | Restricting |
+| 4 | Permissive Block |
+| 5 | Slow Approach |
+| 6 | Off |
+| 7 | Caution |
+| 8 | Approach |
+| 9 | Approach Slow |
+| 10 | Medium Approach |
+| 11 | Medium Clear |
+| 12 | Approach Medium |
+| 13 | Limited Clear |
+| 14 | Approach Limited |
+| 15 | Clear |
+| 16 | Clear Block |
