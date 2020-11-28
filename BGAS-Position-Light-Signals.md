@@ -1,0 +1,1 @@
+[Back to Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Signals)
