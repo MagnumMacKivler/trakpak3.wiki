@@ -43,4 +43,4 @@ These switch machines are named _left and _right depending on which way the swit
 
 (1) The normal `throw_open` and `throw_close` sequences have 3 seconds of wind-up and spin-down at the start and the end... meaning the switch takes 9 seconds to throw. This is used for machines equipped with Low Voltage motors and are typically found out on the mainline or in remote locations where electricity is harder to come by.
 
-(2) The `throw_open_fast` and `throw_close_fast` sequences do not have wind-up or spin-down periods and get right to moving... meaning the switch only takes 3 seconds to throw. This is used for machines equipped with High Voltage motors and are typically found in yards or stations where electrical power is abundant.
+(2) The `throw_open_fast` and `throw_close_fast` sequences do not have wind-up or spin-down periods and get right to moving... meaning the switch only takes about a second to throw. This is used for machines equipped with High Voltage motors and are typically found in yards or stations where electrical power is abundant.
