@@ -2,6 +2,14 @@
 
 Hand-throw stands are commonly found in yards, sidings, service tracks, and even mainlines when the cost of installing remote-controlled power switch machines can't be justified.
 
+* [Bethlehem Steel 51A](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Hand-Throw-Stands#bethlehem-steel-51a)
+
+* [RACOR 22](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Hand-Throw-Stands#racor-22)
+
+* [RACOR 22E](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Hand-Throw-Stands#racor-22e)
+
+* [RACOR 112E](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Hand-Throw-Stands#racor-112e)
+
 ## Bethlehem Steel 51A
 
 `models/trakpak3_us/switchstands/bethlehem_51a_right.mdl`
