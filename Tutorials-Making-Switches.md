@@ -1,3 +1,5 @@
+[Back to Hammer Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Hammer)
+
 Making switches with Trakpak3 is a much simpler process than in previous trakpaks, and only requires two entities: the switch itself, and a lever to throw it.
 
 ![Imgur](https://i.imgur.com/6MM8WEa.png)
@@ -31,3 +33,7 @@ Most of the other keyvalues can be left alone, generally. These are some ones th
 4. Open the switch's properties menu and configure the properties. Set the `Switch Stand` keyvalue to the name of the lever. Note that each lever can only control one switch... if you have multiple switches linked to one lever, it will throw an error in-game! If this happens, use the console command `tp3_switch_debug` to find the offending switches easily. The rest of the switch's keyvalues (except `Skin`) should be left alone for most switches.
 
 ![Imgur](https://i.imgur.com/UotqxLg.png)
+
+And that's it! Once you compile your map, the switch should be ready to use.
+
+![Imgur](https://i.imgur.com/A9lHMwL.png)
