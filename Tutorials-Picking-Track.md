@@ -30,13 +30,13 @@ Example: `_+1056x-0256x+016up`
 
 ## The Main Track Groups
 
-* `straights`: Straight track.
-* `arcs`: Arc curves.
-* `banked`: Banked arc curves.
-* `bends`: Bezier curves which start and end in the same direction (parallel).
-* `dynamics`: Bezier curves which start and end in different directions.
-* `diamonds`: Intersections between two tracks.
-* `switches`: Switches.
+* [straights](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#straights): Straight track.
+* [arcs](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#arcs): Arc curves.
+* [banked](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#banked-arcs): Banked arc curves.
+* [bends](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#bends): Bezier curves which start and end in the same direction (parallel).
+* [dynamics](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#dynamics): Bezier curves which start and end in different directions.
+* [diamonds](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#diamonds): Intersections between two tracks.
+* [switches](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#switches): Switches. Has subcategories for [Turnouts](), [Wyes](), [Sidings](), [Crossovers](), and [Slips]().
 * `spl`: Short for "Special", this can contain bridges, bumpers, turntables, etc.
 
 ### Straights
