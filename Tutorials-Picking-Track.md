@@ -10,6 +10,10 @@ Before you can select a track piece, you need to know what track pack you'll be 
 
 ### Direction
 
+![Imgur](https://i.imgur.com/hBTRKre.png)
+
+The direction codes from 0 to 4 correspond to horizontal "slopes" of the line; 2lt stands for "2 units left for every 4 units forward."
+
 ### Grade
 
 ### Endpoint Dimensions
