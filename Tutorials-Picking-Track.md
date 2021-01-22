@@ -106,11 +106,11 @@ Example: `_+1056x-0256x+016up`
 `0fw` for the starting direction,
 `_4rt` for the ending direction.
 
-### Switches
+## Switches
 
 As switches are the effective combination of two track pieces, there's a lot of variety with how the models are laid out.
 
-**Turnouts (Straight MN, Arc DV)**
+### Turnouts (Straight MN, Arc DV)
 
 `switches\turnouts\r2048\t0fw_1lt_left_+0768x00000_+0704x-0096_mn.mdl`
 
@@ -124,7 +124,7 @@ As switches are the effective combination of two track pieces, there's a lot of 
 * `_+0704x-0096` for the arc endpoint dimensions,
 * `_mn` for the switched state.
 
-**Wyes (Arc MN, Arc DV in equal but opposing directions)**
+### Wyes (Arc MN, Arc DV in equal but opposing directions)
 
 `wyes\w0fw_1lt_1rt_r2048_+0704x-0096_+0704x+0096_dv.mdl`
 
@@ -138,7 +138,7 @@ As switches are the effective combination of two track pieces, there's a lot of 
 * `_+0704x+0096` for the diverging endpoint dimensions,
 * `_dv` for the switched state.
 
-**Sidings (Straight MN, Bend DV, both tracks parallel)**
+### Sidings (Straight MN, Bend DV, both tracks parallel)
 
 `sidings\p0fw_left_minr4096_+1024x00000_+2048x-0192_mn.mdl`
 
@@ -151,7 +151,7 @@ As switches are the effective combination of two track pieces, there's a lot of 
 * `_+2048x-0192` for the diverging endpoint dimensions,
 * `_mn` for the switched state.
 
-**Crossovers (Straight MN, Bend DV, both tracks parallel)**
+### Crossovers (Straight MN, Bend DV, both tracks parallel)
 
 Crossovers are similar in specification to sidings, except that the bend path is cut in half to allow another, identical switch model to be rotated into place.
 
@@ -166,7 +166,7 @@ Crossovers are similar in specification to sidings, except that the bend path is
 * `_+1536x-0192` for the diverging endpoint dimensions,
 * `_mn` for the switched state.
 
-**Double Slips (Special)**
+### Double Slips (Special)
 
 `slips\ds0fw_1lt_left_mn.mdl`
 
