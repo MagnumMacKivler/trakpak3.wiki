@@ -36,8 +36,8 @@ Example: `_+1056x-0256x+016up`
 * [bends](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#bends): Bezier curves which start and end in the same direction (parallel).
 * [dynamics](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#dynamics): Bezier curves which start and end in different directions.
 * [diamonds](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#diamonds): Intersections between two tracks.
-* [switches](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#switches): Switches. Has subcategories for [Turnouts](), [Wyes](), [Sidings](), [Crossovers](), and [Slips]().
-* `spl`: Short for "Special", this can contain bridges, bumpers, turntables, etc.
+* [switches](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#switches): Switches. Has subcategories for [Turnouts](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#turnouts-straight-mn-arc-dv), [Wyes](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#wyes-arc-mn-arc-dv-in-equal-but-opposing-directions), [Sidings](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#sidings-straight-mn-bend-dv-both-tracks-parallel), [Crossovers](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#crossovers-straight-mn-bend-dv-both-tracks-parallel), and [Double Slips](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Picking-Track#double-slips-special).
+* spl: Short for "Special", this can contain bridges, bumpers, turntables, etc.
 
 ### Straights
 
