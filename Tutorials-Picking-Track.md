@@ -112,8 +112,9 @@ As switches are the effective combination of two track pieces, there's a lot of 
 
 **Wyes (Arc MN, Arc DV in equal but opposing directions)**
 
-`w0fw_1lt_1rt_r2048_+0704x-0096_+0704x+0096_dv.mdl`
+`wyes\w0fw_1lt_1rt_r2048_+0704x-0096_+0704x+0096_dv.mdl`
 
+* `wyes\` for the switch type (subfolder),
 * `w` for "wye",
 * `0fw` for the starting direction,
 * `_1lt` for the main ending direction,
@@ -125,12 +126,39 @@ As switches are the effective combination of two track pieces, there's a lot of 
 
 **Sidings (Straight MN, Bend DV, both tracks parallel)**
 
-`p0fw_left_minr4096_+1024x00000_+2048x-0192_mn.mdl`
+`sidings\p0fw_left_minr4096_+1024x00000_+2048x-0192_mn.mdl`
 
+* `sidings\` for the switch type (subfolder),
 * `p` for "Parallel",
 * `0fw` for the starting and ending directions,
 * `_left` for the relative direction of the curve (as seen by the train),
 * `_minr4096` for the estimated minimum curve radius,
 * `_+1024x00000` for the main endpoint dimensions,
 * `_+2048x-0192` for the diverging endpoint dimensions,
+* `_mn` for the switched state.
+
+**Crossovers (Straight MN, Bend DV, both tracks parallel)**
+
+Crossovers are similar in specification to sidings, except that the bend path is cut in half to allow another, identical switch model to be rotated into place.
+
+`xovers\x0fw_left_minr2048_+0768x00000_+1536x-0192_mn.mdl`
+
+* `xovers\` for the switch type (subfolder),
+* `x` for "Crossover",
+* `0fw` for the starting and ending directions,
+* `_left` for the relative direction of the curve (as seen by the train),
+* `_minr2048` for the estimated minimum curve radius,
+* `_+0768x00000` for the main endpoint dimensions,
+* `_+1536x-0192` for the diverging endpoint dimensions,
+* `_mn` for the switched state.
+
+**Double Slips (Special)**
+
+`slips\ds0fw_1lt_left_mn.mdl`
+
+* `slips\` for the switch type (subfolder),
+* `ds` for "Double Slip",
+* `0fw` for the starting direction,
+* `_1lt` for the ending direction,
+* `_left` for the relative direction of the curve (as seen by the train),
 * `_mn` for the switched state.
