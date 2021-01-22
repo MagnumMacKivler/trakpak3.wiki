@@ -19,14 +19,26 @@ Before you can select a track piece, you need to know what track pack you'll be 
 
 ### Straights
 
-`s1024_0fw_0pg_+1024x00000x0000.mdl`
+`straights\s1024_0fw_0pg_+1024x00000x0000.mdl`
 
 The breakdown of a straight piece of track is as follows:
 
 * `s` for "straight",
 * `1024` for the "length" (may be longer for diagonal track),
-* `_0fw` for the direction,
-* `_0pg` for the percent grade,
-* `_+1024` for the forward length,
-* `x00000` for the right length,
-* `x0000` for the height.
+* `_0fw` for the direction (No. 0 forward),
+* `_0pg` for the percent grade (0%),
+* `_+1024x00000x0000` for the endpoint dimensions.
+
+### Arcs
+
+`arcs\r2048\a0fw_2lt_left_146pg_+1056x-0256x+016up.mdl`
+
+The breakdown of an arc curve is as follows:
+
+* `r2048\` for the radius (subfolder),
+* `a` for "arc",
+* `0fw` for the starting direction (No. 0 forward),
+* `_2lt` for the ending direction (No. 2 left),
+* `_left` for the relative direction of the curve (as seen by the train),
+* `_146pg` for the percent grade (1.46%),
+* `_+1056x-0256x+016up` for the endpoint dimensions.
