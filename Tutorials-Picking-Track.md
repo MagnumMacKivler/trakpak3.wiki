@@ -29,8 +29,6 @@ Before you can select a track piece, you need to know what track pack you'll be 
 
 `straights\s1024_0fw_0pg_+1024x00000x0000.mdl`
 
-The breakdown of a straight piece of track is as follows:
-
 * `s` for "straight",
 * `1024` for the "length" (may be physically longer for diagonal track),
 * `_0fw` for the direction,
@@ -40,8 +38,6 @@ The breakdown of a straight piece of track is as follows:
 ### Arcs
 
 `arcs\r2048\a0fw_2lt_left_146pg_+1056x-0256x+016up.mdl`
-
-The breakdown of an arc curve is as follows:
 
 * `r2048\` for the radius (subfolder),
 * `a` for "arc",
@@ -54,8 +50,6 @@ The breakdown of an arc curve is as follows:
 ### Banked Arcs
 
 `banked\r2048\ab0fw_8lt_left_0pg_fb_+2048x-2048x0000.mdl`
-
-The breakdown of a banked arc curve is as follows:
 
 * `r2048\` for the radius (subfolder),
 * `ab` for "Arc, Banked",
@@ -71,8 +65,6 @@ The breakdown of a banked arc curve is as follows:
 
 `bends\b1lt_left_minr4096_226pg_+2000x-0704x+048up.mdl`
 
-The breakdown of a bezier bend curve is as follows:
-
 * `b` for "Bend",
 * `1lt` for the starting and ending directions,
 * `_left` for the relative direction of the curve (as seen by the train),
@@ -84,7 +76,7 @@ The breakdown of a bezier bend curve is as follows:
 
 `(To do once I actually have an example)`
 
-* `d` for "Dynamic Bezier",
+* `d` for "Dynamic Bezier" (shared by Diamonds),
 * ` ` for the starting direction,
 * ` ` for the ending direction,
 * ` ` for the relative direction of the curve (as seen by the train),
@@ -93,3 +85,52 @@ The breakdown of a bezier bend curve is as follows:
 * `_ x x ` for the endpoint dimensions.
 
 ### Diamonds
+
+`diamonds\d0fw_4rt.mdl`
+
+`d` for "Diamond" (shared by Dynamics),
+`0fw` for the starting direction,
+`_4rt` for the ending direction.
+
+### Switches
+
+As switches are the effective combination of two track pieces, there's a lot of variety with how the models are laid out.
+
+**Turnouts (Straight MN, Arc DV)**
+
+`switches\turnouts\r2048\t0fw_1lt_left_+0768x00000_+0704x-0096_mn.mdl`
+
+* `turnouts\` for the switch type (subfolder),
+* `r2048\` for the arc curve radius (subfolder),
+* `t` for "turnout",
+* `0fw` for the starting direction (and end direction of straight part),
+* `_1lt` for the arc ending direction,
+* `_left` for the relative direction of the curve (as seen by the train),
+* `_+0768x00000` for the straight endpoint dimensions,
+* `_+0704x-0096` for the arc endpoint dimensions,
+* `_mn` for the switched state.
+
+**Wyes (Arc MN, Arc DV in equal but opposing directions)**
+
+`w0fw_1lt_1rt_r2048_+0704x-0096_+0704x+0096_dv.mdl`
+
+* `w` for "wye",
+* `0fw` for the starting direction,
+* `_1lt` for the main ending direction,
+* `_1rt` for the diverging ending direction,
+* `_r2048` for the arc radius of both paths,
+* `_+0704x-0096` for the main endpoint dimensions,
+* `_+0704x+0096` for the diverging endpoint dimensions,
+* `_dv` for the switched state.
+
+**Sidings (Straight MN, Bend DV, both tracks parallel)**
+
+`p0fw_left_minr4096_+1024x00000_+2048x-0192_mn.mdl`
+
+* `p` for "Parallel",
+* `0fw` for the starting and ending directions,
+* `_left` for the relative direction of the curve (as seen by the train),
+* `_minr4096` for the estimated minimum curve radius,
+* `_+1024x00000` for the main endpoint dimensions,
+* `_+2048x-0192` for the diverging endpoint dimensions,
+* `_mn` for the switched state.
