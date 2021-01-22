@@ -16,7 +16,17 @@ The direction codes from 0 to 4 correspond to horizontal "slopes" of the line; 2
 
 ### Grade
 
+Grade is usually given by a number followed by "pg". Since railroad grades are usually low by necessity (< 5%), the first digit is the whole number and the rest are decimals. For example `132pg` means "1.32% Grade" (upwards). Negative values mean a downward grade (for example `-265pg` for "2.65% Grade" (downwards)).
+
 ### Endpoint Dimensions
+
+Endpoint dimensions are broken up into two or three values, separated by `x` characters.
+
+Example: `_+1056x-0256x+016up`
+
+* `_+1056`: The first is the "Forward" dimension. Negative values mean the piece goes backwards.
+* `x-0256`: The second is the "Right" dimension. Negative values mean the piece goes left.
+* `x+016up`: The third (if present) is the "Up" dimension. Negative values mean the piece goes down. An "up" or "dn" tag is also applied for easier reading.
 
 ## The Main Track Groups
 
