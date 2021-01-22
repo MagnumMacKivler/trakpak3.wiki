@@ -1,5 +1,7 @@
 [Back to Hammer Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Hammer)
 
+# Picking Track
+
 Trakpak3 track sets can have a staggering number of models. This guide will go through how to find the piece you need by name.
 
 ## Picking a Track Pack
