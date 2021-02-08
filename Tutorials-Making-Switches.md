@@ -30,9 +30,13 @@ Most of the other keyvalues can be left alone, generally. These are some ones th
 
 * `Automatic Only`: This keyvalue prevents people from operating the lever simply by pressing +Use on it, or by using Remote Switcher. The lever can still be controlled by Dispatch Boards, Hammer I/O, or Wiremod.
 
-4. Open the switch's properties menu and configure the properties. Set the `Switch Stand` keyvalue to the name of the lever. Note that each lever can only control one switch... if you have multiple switches linked to one lever, it will throw an error in-game! If this happens, use the console command `tp3_switch_debug` to find the offending switches easily. The rest of the switch's keyvalues (except `Skin`) should be left alone for most switches.
+4. Open the switch's properties menu and configure the properties. Set the `Switch Stand` keyvalue to the name of the lever. Note that each lever can only control one switch... if you have multiple switches linked to one lever, it will throw an error in-game! If this happens, use the console command `tp3_switch_debug` to find the offending switches easily.
 
-![Imgur](https://i.imgur.com/UotqxLg.png)
+The only other keyvalue that needs attention here is `Use Trigger For Occupancy`. Normally, switches only detect trains being "on" them if they are between the blade ends (or the origin) and the frog. However certain switches, like crossovers, or any switch with a straight path (not a problem for curved paths) that extends far past the frog (>48 units) should have this set. If you don't set this, players may be able to throw the switch and there won't be a physics mesh underneath the wheels when it switches! 
+
+The rest of the switch's keyvalues (except `Skin`) should be left alone for most switches.
+
+![Imgur](https://i.imgur.com/01GLEUz.png)
 
 And that's it! Once you compile your map, the switch should be ready to use.
 
