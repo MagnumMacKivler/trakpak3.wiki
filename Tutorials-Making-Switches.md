@@ -8,6 +8,8 @@ Making switches with Trakpak3 is a much simpler process than in previous trakpak
 
 2. Spawn a lever (tp3_switch_lever_anim) into the map. Set the lever's model to whichever switch stand you want. Models designed to work with switches will have a `_left` or `_right` suffix depending on which way the Diverging/Reverse track is supposed to go. To make sure you have the correct model chosen, check the small chevron located near the switch stand in the top-down view in Hammer.
 
+For additional guidance on orienting your switch stand, please see [this page](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Switch-Stand-Orientation).
+
 ![Imgur](https://i.imgur.com/oUt15kO.png)
 
 3. Set the rest of the properties for the lever. The most important one is the Name. For setting bodygroups and skins, consult the [BGAS tables](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Switch-Stands) for the model chosen.
