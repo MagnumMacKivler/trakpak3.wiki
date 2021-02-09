@@ -1,3 +1,5 @@
+[Back to Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Home)
+
 # Packaging Trakpak3 With Your Map
 
 Fortunately, including the core of Trakpak3 (the officially-uploaded content) is as easy as listing Trakpak3's Workshop Addon as a Required Addon. For including other things, like custom models or materials or map-specific lua (like the files needed to run the signals), you will have to include copies of the files in the addon itself.
