@@ -7,7 +7,6 @@
 
 ### Individual Tutorials by Category
 
-* [General Hammer](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Hammer)
-* John Henry
-* [In-Game Setup](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Ingame)
+* [Hammer](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Hammer)
+* [Gmod](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Ingame)
 
