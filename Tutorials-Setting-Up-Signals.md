@@ -79,3 +79,9 @@ By splitting the long single track into multiple blocks, you can have just as ma
 Occasionally in between lengths of single track, you should have passing sidings or double track to allow trains moving in opposite directions to pass each other. A passing siding is effectively two independent single tracks next to each other, with one designated the "main" and the other for "passing".
 
 ![Passing Siding](https://i.imgur.com/o8n4z8b.png)
+
+### Double Track (One Way)
+
+While passing sidings require coordination (by timetable or dispatcher) to let multiple trains through, double track can let many trains through while requiring coordination only at the ends. In this example, the tracks are set up for Right-Hand Running (RHR), meaning trains are not (normally) allowed to proceed on the lefthand track.
+
+![Double RHR](https://i.imgur.com/KW9umsa.png)
