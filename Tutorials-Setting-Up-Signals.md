@@ -41,7 +41,7 @@ In general, signal blocks:
 * Are long enough to fit an entire train without it overlapping onto other blocks.
 * Cover only static track (no switches, movable bridges, etc.). If non-static track is within the block limit, special rules usually apply.
 * Are protected by signals for both entry and exit - Trains can't enter or leave a block without having a signal indication that authorizes it.
-* Are limited to only one train at a time. Under normal circumstances, trains are forbidden from entering an occupied block at anything more than the slowest speed in the rulebook (typically Restricted speed).
+* Are limited to only one train at a time. Under normal circumstances, trains are forbidden from entering an occupied block at anything more than the slowest speed in the rulebook, typically Restricted speed (in other words, the signals are "Permissive" and not "Absolute").
 
 ### Interlockings
 
@@ -58,6 +58,24 @@ Trains are only allowed to move through interlockings if the signals allow it, a
 
 Now, on to some examples.
 
-### Single Track (Basic)
+### Single Track with One Block
 
 The simplest example of a signal block is a length of single track in between two interlockings. The signal block ensures there's only one train on the single track, thus preventing head-on collisions.
+
+![Single Single](https://i.imgur.com/9jdmWan.png)
+
+In these diagrams, the red signals are Absolute signals (can't be passed if showing a Stop indication), and the green signals are Permissive signals (Stop is actually Stop And Proceed). In this example, all the signals are Absolute because they protect interlockings (the black tracks).
+
+### Single Track with Multiple Blocks
+
+The previous example is a good illustrator of how signal blocks work, but suppose your stretch of single track was longer? Long enough to fit multiple trains, even? You wouldn't want to have one signal block for the whole length of track, because there's no reason why you couldn't have multiple trains follow each other in the same direction.
+
+![Single Multiple](https://i.imgur.com/HsRi0nF.png)
+
+By splitting the long single track into multiple blocks, you can have just as many trains on the single track, going in the same direction! Note how the signals in between the blocks are Permissive? Trains following one another in the same direction can enter the block (at a safe, slow speed) even if the signal is showing a Stop [And Proceed] indication, because it's reasonable to expect the train ahead to get moving again.
+
+### Passing Siding
+
+Occasionally in between lengths of single track, you should have passing sidings or double track to allow trains moving in opposite directions to pass each other. A passing siding is effectively two independent single tracks next to each other, with one designated the "main" and the other for "passing".
+
+![Passing Siding](https://i.imgur.com/o8n4z8b.png)
