@@ -9,7 +9,6 @@ Once you have your track laid out and a [Signal System defined](https://github.c
 * Signal Blocks and Interlockings
 * The Signals Themselves
 * Path Loaders
-* Multi-Block Single Track
 
 ## Signal Blocks and Interlockings
 
