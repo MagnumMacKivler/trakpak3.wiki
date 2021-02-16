@@ -26,7 +26,7 @@ To place signal blocks in Hammer:
 
 3. Change the other keyvalues as required. Most of these can be left alone, though you might need to adjust the Trace Height, Width, and Offset if you're using a track gauge that's significantly different from RSG.
 
-The Starting Mode keyvalue should probably be left as Automatic, though if for some reason you want a block that always shows up as "Occupied" (until told otherwise with Hammer inputs), change that to Force Occupied or Force Clear.
+The Starting Mode keyvalue should probably be left as Automatic, though if for some reason you want a block that always shows up as "Occupied" or "Clear" (until told otherwise with Hammer inputs), change that to Force Occupied or Force Clear.
 
 The Scan Speed keyvalue can be left alone now and adjusted later (if needed).
 
