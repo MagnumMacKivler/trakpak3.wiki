@@ -54,7 +54,7 @@ In general, signal blocks:
 * Are protected by signals for both entry and exit - Trains can't enter or leave a block without having a signal indication that authorizes it.
 * Are limited to only one train at a time. Under normal circumstances, trains are forbidden from entering an occupied block at anything more than the slowest speed in the rulebook, typically Restricted speed (in other words, the signals are "Permissive" and not "Absolute").
 
-### Interlockings
+### Interlockings - Rules of Thumb
 
 Generally speaking, signal blocks exist between interlockings. What is an interlocking, you ask? For the purposes of Gmod railroading, an interlocking can be defined as a group of switches on through-track (typically mainlines) that are protected by signals. In modern times, interlockings are sometimes called Control Points (or CPs).
 
@@ -67,7 +67,9 @@ Compared to signal blocks, interlockings:
 
 Trains are only allowed to move through interlockings if the signals allow it, and aren't allowed to change switches or reverse direction until they move to somewhere they can be governed by signals again. Typically, that means trains have to pass all the way through the interlocking. Sometimes, as is the case with passing sidings, the main and passing tracks and the switches are considered one interlocking, but the signals on the main and passing tracks are okay for trains to stop or reverse in.
 
-Now, on to some examples.
+## Signal Block Examples
+
+Now, on to some examples. These will include some common track configurations you could see on any route, as well as some more specialized ones to show just what the block system can really do.
 
 ### Single Track with One Block
 
