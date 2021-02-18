@@ -98,6 +98,26 @@ This example shows a typical pair of crossovers with a junction that goes off so
 
 ![Crossover](https://i.imgur.com/jP8etAO.png)
 
-### Double x Single Track Diamond
+### Complex Interlockings with Logic Gates
 
-While most of the previous examples have been simple, requiring no additional entities besides the tp3_signal_blocks, interlockings that must be covered by signal blocks present a problem. Normally, the signals monitor only one tp3_signal_block at a time. In some interlockings, such as a diamond - which are effectively two main lines that must coordinate between each other to prevent collisions - the signals must monitor multiple blocks at once. The solution to this is the `tp3_logic_gate` entity, which behaves like a tp3_signal_block in every way except instead of scanning tracks, it monitors the states of other signal blocks or logic gates and outputs an occupancy state based on the logical combination of them.
+While most of the previous examples have been simple, requiring no additional entities besides the tp3_signal_blocks, interlockings that must be covered by signal blocks present a problem. Normally, the signals monitor only one tp3_signal_block at a time. In some interlockings, such as a diamond - which are effectively two main lines that must coordinate between each other to prevent collisions - the signals must monitor multiple blocks at once. The solution to this is the `tp3_logic_gate` entity, which behaves like a tp3_signal_block in every way except instead of scanning tracks, it monitors the states of other signal blocks or logic gates and outputs an occupancy state based on the logical combination of them. In general, you will need one tp3_logic_gate for every signal that's part of a complex interlocking.
+
+How do you know when to use logic gates? There are two main reasons why you'd want to use them:
+
+1. There are multiple signal blocks that cover the same piece of track that must be considered together, or
+
+2. There is a signal block that is very short, so the trains shouldn't stop in it, occupancy protection must still be enforced.
+
+What's an example of both of these in action? A Diamond, of course!
+
+![Diamond](https://i.imgur.com/chE8cq5.png)
+
+In this example, the logic gates perform the two functions outlined above. They monitor all the applicable blocks in the area of the diamond to prevent trains from colliding (though still allowing trains on the double track to pass each other). And, because the diamond blocks are so short, they include the block beyond so that trains can't proceed through the diamond without having enough room on the other side as well.
+
+### Bascule Bridge
+
+One final example of how to set up signal blocks would be a movable bridge, such as a bascule bridge. This example is special because of the fact that the bridge can open, which ought to drop the signals to Stop for obvious reasons. Tp3_signal_block entities can be forced to show as occupied using Hammer Inputs/Outputs (I/O).
+
+![Bascule Bridge](https://i.imgur.com/gbsPYCe.png)
+
+The bascule bridge produces outputs that indicate when it's safe for trains to pass. These outputs can be used to force the signal block for the bridge to show as occupied when the bridge is up, and return it to automatic scanning when the bridge is down.
