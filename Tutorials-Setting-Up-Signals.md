@@ -6,10 +6,10 @@
 
 Once you have your track laid out and a [Signal System defined](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit), you can start placing the Hammer entities necessary to make the signals work. This is probably the most complicated subprocess for making a map work, so we'll break it up further into smaller subsections.
 
-* Signal Blocks and Interlockings
-  * [Signal Blocks](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#signal-blocks---rules-of-thumb)
-  * [Interlockings](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#interlockings)
-  * Examples
+* [Signal Blocks and Interlockings](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#signal-blocks-and-interlockings)
+  * [Signal Blocks - Rules of Thumb](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#signal-blocks---rules-of-thumb)
+  * [Interlockings - Rules of Thumb](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#interlockings---rules-of-thumb)
+  * [Examples](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#signal-block-examples)
     * [Single Track with One Block](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#single-track-with-one-block)
     * [Single Track with Multiple Blocks](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#single-track-with-multiple-blocks)
     * [Passing Siding](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#passing-siding)
