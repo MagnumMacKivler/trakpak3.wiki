@@ -7,6 +7,17 @@
 Once you have your track laid out and a [Signal System defined](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit), you can start placing the Hammer entities necessary to make the signals work. This is probably the most complicated subprocess for making a map work, so we'll break it up further into smaller subsections.
 
 * Signal Blocks and Interlockings
+  * [Signal Blocks](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#signal-blocks---rules-of-thumb)
+  * [Interlockings](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#interlockings)
+  * Examples
+    * [Single Track with One Block](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#single-track-with-one-block)
+    * [Single Track with Multiple Blocks](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#single-track-with-multiple-blocks)
+    * [Passing Siding](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#passing-siding)
+    * [Double Track (One-Way)](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#double-track-one-way)
+    * [Double Track (Two-Way)](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#double-track-two-way)
+    * [Crossover with Junction](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#crossover-with-junction)
+    * [Complex Interlocking with Logic Gates](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#complex-interlockings-with-logic-gates)
+    * [Bascule Bridge](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#bascule-bridge)
 * The Signals Themselves
 * Path Loaders
 
