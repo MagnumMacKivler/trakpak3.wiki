@@ -80,8 +80,20 @@ Occasionally in between lengths of single track, you should have passing sidings
 
 ![Passing Siding](https://i.imgur.com/o8n4z8b.png)
 
-### Double Track (One Way)
+### Double Track (One-Way)
 
 While passing sidings require coordination (by timetable or dispatcher) to let multiple trains through, double track can let many trains through while requiring coordination only at the ends. In this example, the tracks are set up for Right-Hand Running (RHR), meaning trains are not (normally) allowed to proceed on the lefthand track.
 
 ![Double RHR](https://i.imgur.com/KW9umsa.png)
+
+### Double Track (Two-Way)
+
+Two-Way (or ambidextrous) double track is usually set up for one-way running, but has the flexibility to allow for irregular circumstances that one-way double track can't handle. Two-Way double track is functionally the same as two multi-block single track segments side by side.
+
+![Double Ambi](https://i.imgur.com/F7rATpr.png)
+
+### Crossover with Junction
+
+This example shows a typical pair of crossovers with a junction that goes off somewhere else. The interlocking is flanked by two-way double track on both ends.
+
+![Crossover](https://i.imgur.com/jP8etAO.png)
