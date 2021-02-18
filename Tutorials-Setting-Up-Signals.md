@@ -97,3 +97,7 @@ Two-Way (or ambidextrous) double track is usually set up for one-way running, bu
 This example shows a typical pair of crossovers with a junction that goes off somewhere else. The interlocking is flanked by two-way double track on both ends.
 
 ![Crossover](https://i.imgur.com/jP8etAO.png)
+
+### Double x Single Track Diamond
+
+While most of the previous examples have been simple, requiring no additional entities besides the tp3_signal_blocks, interlockings that must be covered by signal blocks present a problem. Normally, the signals monitor only one tp3_signal_block at a time. In some interlockings, such as a diamond - which are effectively two main lines that must coordinate between each other to prevent collisions - the signals must monitor multiple blocks at once. The solution to this is the `tp3_logic_gate` entity, which behaves like a tp3_signal_block in every way except instead of scanning tracks, it monitors the states of other signal blocks or logic gates and outputs an occupancy state based on the logical combination of them.
