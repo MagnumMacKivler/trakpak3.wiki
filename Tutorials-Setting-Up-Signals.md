@@ -18,7 +18,9 @@ Once you have your track laid out and a [Signal System defined](https://github.c
     * [Crossover with Junction](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#crossover-with-junction)
     * [Complex Interlocking with Logic Gates](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#complex-interlockings-with-logic-gates)
     * [Bascule Bridge](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#bascule-bridge)
-* The Signals Themselves
+* [The Signals Themselves](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#the-signals-themselves)
+  * [Signal Placement](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#signal-placement)
+  * [Assembling the Signal](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals#assembling-the-signal)
 * Path Loaders
 
 ## Signal Blocks and Interlockings
