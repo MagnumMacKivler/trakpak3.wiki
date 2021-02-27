@@ -134,3 +134,67 @@ One final example of how to set up signal blocks would be a movable bridge, such
 ![Bascule Bridge](https://i.imgur.com/gbsPYCe.png)
 
 The bascule bridge produces outputs that indicate when it's safe for trains to pass. These outputs can be used to force the signal block for the bridge to show as occupied when the bridge is up, and return it to automatic scanning when the bridge is down.
+
+## The Signals Themselves
+
+Now that you have all your tp3_signal_blocks placed, it's time to place the actual signals. There are three entities that are used to make signals:
+
+1. `tp3_signal_master` - At bare minimum, this is all you need to make a signal. This entity will set its own bodygroups/animations/skins and communicate with trains and the rest of the signal system, dispatch boards, etc.
+
+2. `tp3_signal_slave` - Does not control or communicate anything, but receives bodygroup/animation/skin commands from a tp3_signal_master that controls it. These are used to make multi-part signals, such as a signal with 3 heads. One tp3_signal_master can control 2 tp3_signal_slaves.
+
+3. `prop_static` - Poles, brackets, signal bridges, or any other static hardware used to support the signal.
+
+For the purposes of this tutorial, I'm using using the term "signal" to refer to the whole installation: tp3_signal_master plus any tp3_signal_slaves and props to mount them on. "Master Signal" and "Slave Signal" will refer to tp3_signal_master and tp3_signal_slave of course.
+
+### Signal Placement
+
+The images above give a general idea of where signals ought to be placed. As I've described before, signals should be placed to protect entry into, and exit from, signal blocks. When you have a chain of blocks, of course, that translates to one signal roughly where the two blocks are supposed to meet. Because the signals need to reference signals **in front of them**, I recommend you start at the **end** of the line and work your way **backwards**, if it's practical to do so.
+
+The positioning of a signal in the world depends on a lot of factors, such as locale, time period, type of signal, etc. For most signals, they are placed on masts (poles) 12 to 24 feet high (Trakpak3's signal masts are categorized by height) and on the side of the tracks the engineer would be able to see best. So in the US, typically they would be on the righthand side of the tracks unless there was a good reason not to. In fact, it was a *requirement* for high signals (i.e. not dwarf signals) to be above and to the right of the tracks before the 1980s in the US due to standards dating back to the steam era.
+
+In the modern day, where locomotives are typically low-nose and short-hood forward, the one requirement is that **the engineer should be able to see the signal.** That may mean you have to make it really tall to be seen over another train.
+
+### Assembling the Signal
+
+1. Place the entities.
+
+As I mentioned above, signals are made of mounting props, one master signal, and 0 to 2 slave signals. Conventionally, the master signal goes on top (if using a multi-head signal), or is the "main" head (if using something like B&O CPL, where there's a main head surrounded by "orbital" lights).
+
+![Signal Pieces](https://i.imgur.com/IMLFtce.png)
+
+2. Name the signal entities.
+
+Give the tp3_signal_master and tp3_signal_slave some nice, descriptive names. The master signal will need to reference the two slave signals "below" it, so use the `Slave Signal 1` and `Slave Signal 2` keyvalues in the master signal's properties for those.
+
+3. Configure the Master Signal Properties.
+
+![Master Signal](https://i.imgur.com/GvWl4lU.png)
+
+Besides the bodygroups/skin/model stuff, the important ones you will want to set are:
+
+  * `Signal System Name` - the filename (no extension) of the Signal System that the signal will be using. This is a file [you should have made earlier using SigEdit](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit). The signal system file is kept in `<your addon>/lua/trakpak3/signalsystems/<your map>/`.
+
+  * `Signal Type` - the signal type in the Signal System that this signal will use. Signal types are defined in the signal system.
+
+  * `Tags` - a list of all the signal tags this signal will use, separated by spaces. Signal tags are defined in the signal system.
+
+  * `Starting CTC State` - all signals have a "CTC State" that has the values "Allow" and "Hold". Signals with the "Allow" CTC state will behave like you'd normally expect, displaying an aspect based on the track and block conditions ahead of it, and the next signal in the system. Signals with the "Hold" CTC state (should) always display the most restrictive indication (usually "Stop"), even if the way ahead is clear. There are more options that can be set using Hammer I/O or Dispatch boards, but Hold and Allow are the only two permanent ones.
+
+  * `Signal Block` - a tp3_signal_block or tp3_logic_gate that this signal will monitor, and factor its occupancy state into deciding what aspect to display. This should generally correspond to the tp3_signal_block just beyond the signal. If you don't specify this value, the signal will assume the way ahead is always clear (this can be used to make "distant" signals).
+
+  * `Next Signal` - a tp3_signal_block that this signal will monitor the Next Signal and factor its speed/route information into deciding what aspect to display. This should generally correspond to the tp3_signal_master just beyond the signal. If you don't specify this value, the signal will operate based on block occupancy alone (this can be used to make "home" signals).
+
+If you leave both Signal Block and Next Signal blank, the signal will assume the most favorable conditions possible. This can be used to make "off-map" signals, where trains can disappear into a tunnel or something and be deleted. Additionally, at interlockings, the Signal Block and Next Signal can be changed as the switches are set (more on that discussed later).
+
+Generally, for signals that are intended to have **Dispatch Board or Hammer I/O control** and protect the entry/exit for interlockings, the default value should be "Hold". For all other signals, the default value should be "Allow".
+
+  * `Cab Signal Pos` - a position in the world that cab signal boxes will use to detect when they're "passing" the signal. If you have the master signal selected, you may notice a small white circle (in the 2D views) or a purple sphere (in the 3D view) roughly at the center of the model. You can drag that around in the 2D views to set this keyvalue easily. Generally it should be in the middle of the rails, about one locomotive length (500ish - 750ish units) before the signal.
+
+The rest of the keyvalues can usually be left alone. If you're using a model with animations (such as the semaphore or banjo signals), you may wish to play with the Animation Behavior values, which affect the "physics" of the animation, making it bouncy or smooth or whatever.
+
+4. (Situational) Configure the Slave Signal properties.
+
+The slave signals are designed to be controlled by the master signals, so will only need to change the appearance keyvalues such as skin, bodygroups, and animation behaviors.
+
+Repeat as necessary until you have all your signals placed.
