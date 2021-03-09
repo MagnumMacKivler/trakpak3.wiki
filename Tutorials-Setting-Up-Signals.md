@@ -207,3 +207,26 @@ Path Loaders (tp3_path_loader) are used to give signals special behavior that is
 
 ### Placing Path Loaders
 
+Because each path loader represents a valid route through an interlocking, you are going to need one for every valid route through the interlocking. In other words, for every entrance to an interlocking, you'll need one path loader for every exit that can be reached from that entrance. That can add up to a lot of path loaders! To reduce the burden on the mapper, each path loader works in both directions, so you won't need two path loaders for the same route.
+
+Let's take a look at an example. Take this simple interlocking for instance:
+
+![Blank Interlocking](https://i.imgur.com/KT9UQy6.png)
+
+We're going to go through all the valid ways a train can pass through this interlocking. The first, most obvious ways, are when all the switches are set to their Normal position (i.e. straight). We'll call these the "Main" paths.
+
+![Mains](https://i.imgur.com/OGHz4Mb.png)
+
+Now, suppose either crossovers S1 or S2 (but not both) is thrown to its Reverse position. That produces two more paths, which we'll call the "Xover" paths.
+
+![Xovers](https://i.imgur.com/sWbfaJG.png)
+
+Lastly, suppose we want to use the turnout. If the turnout switch S3 is thrown Reverse, you have one path if S1 is Normal and another path if S2 is Reverse. We'll call these the "Turnout" paths.
+
+![Turnouts](https://i.imgur.com/0uBSVMB.png)
+
+*But wait, isn't there one more way you can get through the interlocking?*
+
+Yes, there is, but it's stupid. Nobody will have a good enough reason to want to use this route. If someone *really* does need to use it, throw the switches and give them a Force Restricting aspect to get them through. But I wouldn't waste an entity for this path. Any paths through an interlocking which are similarly useless should not get a path loader.
+
+![Stupid](https://i.imgur.com/7zK2Rmf.png)
