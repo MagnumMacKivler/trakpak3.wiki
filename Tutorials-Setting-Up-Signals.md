@@ -205,7 +205,7 @@ Repeat as necessary until you have all your signals placed.
 
 Path Loaders (tp3_path_loader) are used to give signals special behavior that is dependent on switches. Each path loader represents a valid route through an interlocking, in both the forward and reverse directions. When the switches of an interlocking are set to produce a path loader's route, it will change certain signal parameters to reflect the new route. They can change a signal's block and nextsignal, as well as set other parameters like route (switch) speed and divergence (main/diverging).
 
-### Placing Path Loaders
+### One for Every Route
 
 Because each path loader represents a valid route through an interlocking, you are going to need one for every valid route through the interlocking. In other words, for every entrance to an interlocking, you'll need one path loader for every exit that can be reached from that entrance. That can add up to a lot of path loaders! To reduce the burden on the mapper, each path loader works in both directions, so you won't need two path loaders for the same route.
 
@@ -230,3 +230,8 @@ Lastly, suppose we want to use the turnout. If the turnout switch S3 is thrown R
 Yes, there is, but it's stupid. Nobody will have a good enough reason to want to use this route. If someone *really* does need to use it, throw the switches and give them a Force Restricting aspect to get them through. But I wouldn't waste an entity for this path. Any paths through an interlocking which are similarly useless should not get a path loader.
 
 ![Stupid](https://i.imgur.com/7zK2Rmf.png)
+
+As you can see, even a simple interlocking can have a large number of routes. This simple one with three switches (the crossovers count as one each) has six! And the number only gets higher the more complex the interlocking gets.
+
+### Placing and Configuring the Path Loaders
+
