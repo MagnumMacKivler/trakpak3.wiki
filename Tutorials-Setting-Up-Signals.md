@@ -200,3 +200,10 @@ The rest of the keyvalues can usually be left alone. If you're using a model wit
 The slave signals are designed to be controlled by the master signals, so will only need to change the appearance keyvalues such as skin, bodygroups, and animation behaviors.
 
 Repeat as necessary until you have all your signals placed.
+
+## Path Loaders
+
+Path Loaders (tp3_path_loader) are used to give signals special behavior that is dependent on switches. Each path loader represents a valid route through an interlocking, in both the forward and reverse directions. When the switches of an interlocking are set to produce a path loader's route, it will change certain signal parameters to reflect the new route. They can change a signal's block and nextsignal, as well as set other parameters like route (switch) speed and divergence (main/diverging).
+
+### Placing Path Loaders
+
