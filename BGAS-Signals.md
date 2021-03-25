@@ -16,7 +16,7 @@
 
 * [Upper Quadrant Semaphore Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Upper-Quad-Semaphores)
 
-* Hall Disc (Banjo) Signals
+* [Hall Disc (Banjo) Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Hall-Disc,-Single)
 
 * Railroad Crossing Signals
 
