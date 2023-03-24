@@ -1,3 +1,5 @@
+[Back to Hammer Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Hammer)
+
 # Why Set a Speed Limit?
 
 Speed limits on railroads are set by a large number of factors, but the chief one is the radius of curvature of the trackage. The tighter the curve, the slower a train must proceed through it to prevent derailments. Typically, speed limits are applied to long sections of track, so that engineers don't need to make frequent speed adjustments--trains are heavy, after all, and they can't speed up and slow down quickly. **For a given section of track, the speed limit should be such that a train traveling through it can safely traverse the tightest curve in that section without needing to slow down.** So, for example, if a section has one curve good for 30 MPH, one curve good for 40 MPH, and one curve good for 50 MPH, the entire section must be rated for 30 MPH.
