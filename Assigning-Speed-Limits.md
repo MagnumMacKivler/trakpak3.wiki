@@ -39,9 +39,44 @@ If you're trying to determine the speed limit of another radius, you can get a r
 
 From science, of course!
 
-### Method
-
-I made a test map consisting of circular rings of track with curve radii 2048, 3072, 4096, 6144, and 8192 (the default principal radii available in Trakpak3 RSG). Then, a test train consisting of three cars (Magtrains 50' Boxcars on Magtrains Barber S2 trucks) was accelerated around each of the circular loops and the speed, in Player Scale MPH, was monitored. The approximate speed at which the train derailed was recorded.
-
 ### Hypothesis
 
+Trakpak3 curves are assumed to be arcs, or fractional circles, with a constant radius. When a train exceeds the maximum speed of a curve, it risks derailment when the centripetal force exerted by the rails can no longer constrain it to that circular path, and it begins to tip over. The formula for centripetal force (commonly mislabeled centrifugal force), is as follows:
+
+`F = MV²/R`, where
+
+F = Centripetal Force,
+M = Mass of the object (the train),
+V = Tangential Velocity (speed) of the object, and
+R = Radius of the circular path.
+
+Solving for V, we get V = `sqrt(FR/M)`. It's safe to assume that the mass of the train is constant during this motion, and that the Centripetal Force, which is due to the train's weight keeping it from tilting over the outside rail, has a maximum value which is constant. When the required centripetal force exceeds what gravity can provide, the train tips over and derails. Since F and M are constant in this equation, the maximum speed is therefore proportional to the square root of the radius of curvature. This means that in order to have a derail speed twice as high, the curve radius must be four times as large and so on.
+
+### Method
+
+I made a test map consisting of circular rings of track with curve radii 2048, 3072, 4096, 6144, and 8192 (the default principal radii available in Trakpak3 RSG). Then, a test train consisting of three cars (Magtrains 50' Boxcars on Magtrains Barber S2 trucks) was accelerated around each of the circular loops and the speed, in Player Scale MPH, was monitored. The approximate speed at which the train derailed due to tipping or rolling over was recorded. Derailments due to anomalous behavior of Source Physics (for example, bumping the car upward off the rails as if striking an object) were not counted for the purposes of the test, but were recorded for completeness.
+
+Three trials were performed:
+1. Using the models' stock weights (15,000 for the carbodies, 5000 per truck; about 55 Tons using Car Weight Handler 2 (CWH2))
+2. Using the minimum weight setting for CWH2 (20 Tons)
+3. Using the maximum weight setting for CWH2 (200 Tons)
+
+*Note: though mass in Source is meant to be represented in kilograms, CWH2 (designed for use with RLC PT 2's Weight System) uses a 50% weight scale.*
+
+### Results
+
+The speeds at which the trains derailed (MPH) on each curve are recorded as follows:
+
+| - | r2048 | r3072 | r4096 | r6144 | r8192 |
+| --- | --- | --- | --- | --- | --- |
+| Trial 1 | 60 | 73 | 84 | 104 | 118 |
+| Trial 2 | 60 | 73 | 83 | 104 | 115 |
+| Trial 3 | 59 | 73 | 84 | 102 | 116 |
+
+Anomalies:
+- Trial 2, r8192, the train derailed at 100 MPH initially. This was not due to rollover from high speeds, but rather due to Source Physics bumping the car upwards. The test was re-performed, yielding a derailment speed of 115 MPH
+- Trial 3, r6144, the train derailed at 75 MPH initially, again due to Source Physics bumping the car upwards. The test was re-performed. Another physics bump occurred on the second run, but the train came to rest back on the rails, and the test was continued, yielding a derailment speed of 102 MPH.
+
+### Observations
+
+1. The mass of the train did not significantly affect the speed at which trains derailed. This is consistent with the hypothesis since the gravitational force keeping the train on the rails scales with the mass of the train (F = Mg), and thus the ratio F/M stays constant.
