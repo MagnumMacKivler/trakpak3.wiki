@@ -14,3 +14,4 @@
 
 * Setting Up Signals
 
+* [Assigning Speed Limits](https://github.com/MagnumMacKivler/trakpak3/wiki/Assigning-Speed-Limits)
