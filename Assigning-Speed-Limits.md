@@ -1,9 +1,9 @@
-# Assigning Speed Limits
+# Why Set a Speed Limit?
 
 Speed limits on railroads are set by a large number of factors, but the chief one is the radius of curvature of the trackage. The tighter the curve, the slower a train must proceed through it to prevent derailments. Typically, speed limits are applied to long sections of track, so that engineers don't need to make frequent speed adjustments--trains are heavy, after all, and they can't speed up and slow down quickly. **For a given section of track, the speed limit should be such that a train traveling through it can safely traverse the tightest curve in that section without needing to slow down.** So, for example, if a section has one curve good for 30 MPH, one curve good for 40 MPH, and one curve good for 50 MPH, the entire section must be rated for 30 MPH.
 
 ## Quick & Dirty
-Below some quick reference tables for the default principal Trakpak3 curve radii. Speed values are given in **Player Scale** MPH/KPH! KPH Values are calculated from the MPH values and rounded to the nearest 5. All track curve radii given are in hammer units (Player Scale inches) and assuming **non-superelevated** (not banked) curves.
+Below are some quick reference tables for the default principal Trakpak3 curve radii. Speed values are given in **Player Scale** MPH/KPH! KPH Values are calculated from the MPH values and rounded to the nearest 5. All track curve radii given are in hammer units (Player Scale inches) and assuming **non-superelevated** (not banked) curves.
 
 ### Natural Speed Limits
 These are speed limits that will look and feel natural for each radius of curve. These may be used as a starting point and can be adjusted up or down as desired.
@@ -16,7 +16,7 @@ These are speed limits that will look and feel natural for each radius of curve.
 | r8192 | 80 | 130 |
 
 ### Maximum Safe Speed Limits
-These are speed limits that are the highest a train can safely navigate a curve of the specified radius. There is an approximate +20MPH safety factor to these values, which allows for some pretty egregious overspeeding without running into tipping issues (more on that below).
+These speed limits are the fastest a train can safely navigate a curve of the specified radius. There is an approximate +20MPH safety factor to these values, which allows for some pretty egregious overspeeding without running into tipping issues (more on that below).
 | Radius | MPH | KPH |
 | --- | --- | --- |
 | r2048 | 40 | 65 |
@@ -40,6 +40,8 @@ Below is a graph showing the actual derailment speeds, the maximum safe speed li
 ### Caveats
 
 This analysis only covers speed limits based on the tipping speed on a curve, and does not take into any other factors which may influence your decisions. Speed limits of prototypic railroads often take into account the availability of wayside and cab signaling, visual sight distance, proximity to certain industries and facilities, etc. Additionally, because this article is about Garry's Mod, the possibility that the Source Engine may simply buck your train off the tracks for no good reason must be considered, and effects like these only become more frequent as speed increases.
+
+In general, Garry's Mod rolling stock has an artificially lower center of mass and cartoonishly large flanges (the standard has been 5" flanges since the PHX days!), which make them unusually resistant to derailments. However, in real life, some rolling stock is more vulnerable to tipping over (typically freight cars) and thus trains that pull them must sometimes go slower than the posted speed limits--sometimes, railroads may even specify two limits for passenger and freight trains!
 
 ## Where Did These Numbers Come From?
 
@@ -80,7 +82,7 @@ The speeds at which the trains derailed (MPH) on each curve are recorded as foll
 | Trial 3 | 59 | 73 | 84 | 102 | 116 |
 
 Anomalies:
-- Trial 2, r8192, the train derailed at 100 MPH initially. This was not due to rollover from high speeds, but rather due to Source Physics bumping the car upwards. The test was re-performed, yielding a derailment speed of 115 MPH
+- Trial 2, r8192, the train derailed at 100 MPH initially. This was not due to rollover from high speeds, but rather due to Source Physics bumping the car upwards. The test was re-performed, yielding a derailment speed of 115 MPH.
 - Trial 3, r6144, the train derailed at 75 MPH initially, again due to Source Physics bumping the car upwards. The test was re-performed. Another physics bump occurred on the second run, but the train came to rest back on the rails, and the test was continued, yielding a derailment speed of 102 MPH.
 
 ### Observations
