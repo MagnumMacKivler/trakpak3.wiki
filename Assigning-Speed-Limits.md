@@ -6,7 +6,7 @@ Speed limits on railroads are set by a large number of factors, but the chief on
 Below some quick reference tables for the default principal Trakpak3 curve radii. Speed values are given in **Player Scale** MPH/KPH! KPH Values are calculated from the MPH values and rounded to the nearest 5. All track curve radii given are in hammer units (Player Scale inches) and assuming **non-superelevated** (not banked) curves.
 
 ### Natural Speed Limits
-These are speed limits that will look and feel natural for each radius of curve.
+These are speed limits that will look and feel natural for each radius of curve. These may be used as a starting point and can be adjusted up or down as desired.
 | Radius | MPH | KPH |
 | --- | --- | --- |
 | r2048 | 30 | 50 |
@@ -16,7 +16,7 @@ These are speed limits that will look and feel natural for each radius of curve.
 | r8192 | 80 | 130 |
 
 ### Maximum Safe Speed Limits
-These are speed limits that are the highest a train can safely navigate a curve of the specified radius. There is an approximate +20MPH safety factor to these values, which allows for some pretty egregious overspeeding without running into issues (more on that below).
+These are speed limits that are the highest a train can safely navigate a curve of the specified radius. There is an approximate +20MPH safety factor to these values, which allows for some pretty egregious overspeeding without running into tipping issues (more on that below).
 | Radius | MPH | KPH |
 | --- | --- | --- |
 | r2048 | 40 | 65 |
@@ -33,11 +33,17 @@ If you're trying to determine the speed limit of another radius, you can get a r
 
 `Max Safe Speed (MPH) = (Radius / 102.4) + 20`
 
+Below is a graph showing the actual derailment speeds, the maximum safe speed limits, and the natural speed limits for each of the curves.
+
 ![Imgur](https://i.imgur.com/s3Jlrc1.png)
 
-## Where did I get these numbers from?
+### Caveats
 
-From science, of course!
+This analysis only covers speed limits based on the tipping speed on a curve, and does not take into any other factors which may influence your decisions. Speed limits of prototypic railroads often take into account the availability of wayside and cab signaling, visual sight distance, proximity to certain industries and facilities, etc. Additionally, because this article is about Garry's Mod, the possibility that the Source Engine may simply buck your train off the tracks for no good reason must be considered, and effects like these only become more frequent as speed increases.
+
+## Where Did These Numbers Come From?
+
+The Scientific Method was used to determine the Derailment Speed values experimentally. The Maximum Safe and Natural speed limits were determined based on experiences during the test and with gmod trainbuild as a whole.
 
 ### Hypothesis
 
@@ -54,7 +60,7 @@ Solving for V, we get V = `sqrt(FR/M)`. It's safe to assume that the mass of the
 
 ### Method
 
-I made a test map consisting of circular rings of track with curve radii 2048, 3072, 4096, 6144, and 8192 (the default principal radii available in Trakpak3 RSG). Then, a test train consisting of three cars (Magtrains 50' Boxcars on Magtrains Barber S2 trucks) was accelerated around each of the circular loops and the speed, in Player Scale MPH, was monitored. The approximate speed at which the train derailed due to tipping or rolling over was recorded. Derailments due to anomalous behavior of Source Physics (for example, bumping the car upward off the rails as if striking an object) were not counted for the purposes of the test, but were recorded for completeness.
+A test map was constructed, consisting of circular rings of track with curve radii 2048, 3072, 4096, 6144, and 8192 (the default principal radii available in Trakpak3 RSG). Then, a test train consisting of three cars (Magtrains 50' Boxcars on Magtrains Barber S2 trucks) was accelerated around each of the circular loops and the speed, in Player Scale MPH, was monitored. The approximate speed at which the train derailed due to tipping or rolling over was recorded. Derailments due to anomalous behavior of Source Physics (for example, bumping the car upward off the rails as if striking an object) were not counted for the purposes of the test, but were recorded for completeness.
 
 Three trials were performed:
 1. Using the models' stock weights (15,000 for the carbodies, 5000 per truck; about 55 Tons using Car Weight Handler 2 (CWH2))
@@ -80,3 +86,4 @@ Anomalies:
 ### Observations
 
 1. The mass of the train did not significantly affect the speed at which trains derailed. This is consistent with the hypothesis since the gravitational force keeping the train on the rails scales with the mass of the train (F = Mg), and thus the ratio F/M stays constant.
+2. The plot of derailment speeds versus radius approximates the shape of a square root curve. This is consistent with the hypothesis suggesting a square root relationship between maximum speed and curve radius. However, the curve was approximately linear over the range from r2048 to r8192.
