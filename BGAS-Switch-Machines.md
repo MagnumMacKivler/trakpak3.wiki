@@ -27,7 +27,7 @@ These switch machines are named _left and _right depending on which way the swit
 | 4 | 5E (Post 1988, External Controller, No Lever) |
 | 5 | 5F (Post 1988, External Controller, With Lever) |
 | 6 | 5G (Post 1988, Internal Controller, No Lever) |
-| 7 | 5H (Post 1988, External Controller, With Lever) |
+| 7 | 5H (Post 1988, Ixternal Controller, With Lever) |
 
 ### Model Animations
 
