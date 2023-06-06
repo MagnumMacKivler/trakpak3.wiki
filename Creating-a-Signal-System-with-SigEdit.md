@@ -37,7 +37,7 @@ I use the forward slash key ( `bind / tp3_signal_editor` ), but you can use any 
 
 Upon pressing the key for the first time, you should be greeted by a small window with a couple of buttons and a text box. 
 
-![New/Load](https://i.imgur.com/2rOgPY7.png)
+![New/Load](https://i.imgur.com/SbBrbFY.png)
 
 Since we're making a signal system from scratch, we're going to want to create a new one.
 
@@ -58,7 +58,7 @@ Immediately after you complete the last step, you should find yourself face to f
 
 If everything is successful, a chat message should appear, indicating that the file is saved correctly.
 
-![Imgur](https://i.imgur.com/zXZGyN7.png)
+![Imgur](https://i.imgur.com/Ztztttg.png)
 
 It is recommended that you save frequently while making signal systems.
 
@@ -66,7 +66,7 @@ It is recommended that you save frequently while making signal systems.
 
 Now that we have a basic save set up, we can start defining the list of rules that the signal system can display. Use the tabs at the top of the window to navigate to the `Define Rules` window.
 
-![Imgur](https://i.imgur.com/zjtxhsf.png)
+![Imgur](https://i.imgur.com/FcGucX5.png)
 
 Each Rule we make corresponds to a signal indication from the railroad's rulebook. Looking at our D&H signal chart, we can see there are a total of 9 rules: Stop, Stop and Proceed, Medium Approach, Approach, Medium Approach Medium, Medium Clear, Advance Approach, Approach Medium, and Clear. Let's start from the most restrictive of the list and work our way up.
 
@@ -81,9 +81,9 @@ Each Rule we make corresponds to a signal indication from the railroad's ruleboo
 
 *Note 2: The Rule Color is **not** what the signal will show (we will configure that later). Instead, this is the color that the engineer will see when he/she uses Signal Vision to decode signals in-game.*
 
-![Imgur](https://i.imgur.com/3645jio.png)
+![Imgur](https://i.imgur.com/uQVCFwm.png)
 
-![Imgur](https://i.imgur.com/uyVdM04.png)
+![Imgur](https://i.imgur.com/ZCvrSSB.png)
 
 Some tips and tricks for defining rules:
 
@@ -101,17 +101,17 @@ Use the tabs again to navigate to the `Define Signal Types & Tags` window. Here 
 
 Some signal systems use many different signal types to show specific rules. For example, a railroad might use Color Light signals, Semaphores, and Position Light signals - and they all have different ways to show "Stop"! Some might use bodygroups, some may use skins, and some may use animation cycle (fraction), and some may use different values for each one. To organize these, signals should be split up into Signal Types; all the signals in one Signal Type should behave the same for each rule they are expected to show.
 
-![Imgur](https://i.imgur.com/SQ7PNsD.png)
+![Imgur](https://i.imgur.com/tqsMXvM.png)
 
-For the purposes of this test, we'll be setting up two different signal types: one for Color Light / Searchlight signals (they use the same system), and one for semaphores.
+For the purposes of this test, we'll be setting up three different signal types: one for Color Light / Searchlight signals (they use the same system), one for dwarf color light signals, and one for semaphores.
 
 1. In the Signal Type Name box, type the name of a signal type. For our example, type "cl_high" for wayside (high) color light signals.
 2. Press `Add Signal Type`. The signal type should now appear in the list to the left.
-3. Repeat steps 1 & 2 for all other signal types your system will support. For our example, add a signal type "uq_high" for upper quadrant semaphore signals.
+3. Repeat steps 1 & 2 for all other signal types your system will support. For our example, add a signal type "cl_dwarf" for the color light dwarf signals and "uq_high" for upper quadrant semaphore signals.
 
 As always, don't forget to save!
 
-![Imgur](https://i.imgur.com/XJYJlVo.png)
+![Imgur](https://i.imgur.com/LLGPfIV.png)
 
 ### Tags
 
@@ -119,11 +119,11 @@ Tags are additional information that the mapper can assign to a signal to give i
 
 1. In the Tag Name box, type the name of the tag you wish to add. For our example, type "abs". This will be used to make automatic block signals display Stop and Proceed instead of Stop.
 2. Press `Add Tag`. The tag should now appear in the list on the right.
-3. Repeat steps 1 & 2 for all the tags your system will support. For our example, add a second tag "medium", and a third tag "adv". These will be used to limit signals to medium speed indications, and to allow use of a special indication later on.
+3. Repeat steps 1 & 2 for all the tags your system will support. Some other signals can use tags to designate grade signals, but our example doesn't have them, so we'll just keep 'abs' for now.
 
 Don't forget to save!
 
-![Imgur](https://i.imgur.com/d2Dlkzr.png)
+![Imgur](https://i.imgur.com/17Vt47p.png)
 
 # Signal Interpretations
 
@@ -131,7 +131,7 @@ Use the tabs at the top to navigate to the `Signal Interpretations` window. Here
 
 The Signal Interpretations window is used to define how each Signal Type expresses each rule. For example, a color light signal will use bodygroups to show the colors red, yellow, and green. A semaphore, however, will use a combination of bodygroups and animation cycle!
 
-![Imgur](https://i.imgur.com/GaCQH42.png)
+![Imgur](https://i.imgur.com/tVLiAMw.png)
 
 ## Setting the Preview Models
 
@@ -155,12 +155,42 @@ You have successfully configured the Signal Type cl_high's aspect for Stop. When
 
 Now, repeat the process for all the other Rules in the `Rule Name` list. If you don't know what bodygroup to choose to replicate a certain color, you can always consult the [Bodygroup, Animation, and Skin (BGAS) guides](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Signals) for the signal models chosen. Additionally, you can Copy and Paste a bodygroup setup using the `Copy Data` and `Paste into Selected` buttons.
 
-![Imgur](https://i.imgur.com/Z5QPxRS.png)
+![Imgur](https://i.imgur.com/5bf4qvH.png)
 
-A few things to note:
+![Imgur](https://i.imgur.com/1JKU15H.png)
 
-* Some Rules may be identical for the same Signal Type. For example, "Stop" and "Stop and Proceed" will both show up as three reds - The "Stop and Proceed" signals are discernible by the number plate affixed to the signal mast, which indicates a permissive signal. We have already partially added provisions for that by adding the "abs" tag; we will finish that later on.
-* A Signal Type does not need to be able to display every single aspect. Dwarf signals, for example, sometimes cannot display full speed aspects. It's possible to add checks for that using Tags later on.
+Some Rules may be identical for the same Signal Type. For example, "Stop" and "Stop and Proceed" will both show up as three reds - The "Stop and Proceed" signals are discernible by the number plate affixed to the signal mast, which indicates a permissive signal. We have already partially added provisions for that by adding the "abs" tag; we will finish that later on.
+
+### Color Light Dwarf
+
+Next, we'll set up the Color Light Dwarf signal. The color light dwarf signal is a single model, so just set the topmost signal to `models/trakpak3_us/signals/colorlight/dwarf_ryg.mdl` and select the "cl_dwarf" Signal Type.
+
+![Imgur](https://i.imgur.com/dflU6Bn.png)
+
+Now, we just repeat the process we did for the high signals... except, there's a problem. Dwarf signals can typically only show reduced-speed aspects, which is why this one has only one head. For example, the dwarf signal should be able to show Medium Approach and Medium Clear, but not Approach or Clear (regular). To correct this, we'll be taking advantage of the Rule Override feature.
+
+To start with, set up all the indications the dwarf signal should have no trouble showing: Stop, Stop and Proceed, Medium Approach, and Medium Clear. The color light dwarf signal works a little differently from the high signals; instead of just setting the first bodygroup, you have to set three of them, because the lights are independently controllable.
+
+| Color | Bodygroups |
+|---|---|
+| Red | 1 0 0 |
+| Amber | 0 4 0 |
+| Green | 0 0 6 |
+
+![Imgur](https://i.imgur.com/0b3X1sg.png)
+
+Now that we have the good indications down, we can set up the overrides for the indications that it can't show: Approach, Medium Approach Medium, Approach Medium, Advance Approach, and Clear. We'll start with Approach. You don't need to fill in any of the boxes, just set the Rule Override combo box to a valid indication, in this case "Medium Approach", and hit Apply.
+
+![Imgur](https://i.imgur.com/gjOujDJ.png)
+
+Then, just repeat for the other invalid indications. You want to pick the least restrictive indication that is guaranteed to get the train to the next signal safely; in this example, the indications that would require the train to approach the next signal at reduced speed (Approach Medium + Medium Approach Medium) default to Medium Approach instead, because the rules for this signal system imply that the train could speed up if given a Medium Clear... by having the train be prepared to stop at the next signal, they are definitely going to be going less than medium speed.
+
+| Invalid Indication | Overrides To: |
+| --- | --- |
+| Medium Approach Medium | Medium Approach |
+| Approach Medium | Medium Approach |
+| Advance Approach | Medium Clear |
+| Clear | Medium Clear |
 
 ### Upper Quadrant Semaphore
 
@@ -181,7 +211,7 @@ Animation Cycle is a normalized (0 to 1) value representing how far along the an
 
 5. Repeat the process for the rest of the rules as needed.
 
-![Imgur](https://i.imgur.com/NvgKU4b.png)
+![Imgur](https://i.imgur.com/mZy5qUd.png)
 
 And don't forget to save!
 
@@ -191,7 +221,7 @@ Now that you've set up all the Rules, Signal Types, and Tags, it's time to make 
 
 Use the tabs to navigate to the `Logic Editor` window.
 
-![Imgur](https://i.imgur.com/AtfgdfL.png)
+![Imgur](https://i.imgur.com/AamRGkS.png)
 
 SigEdit's Logic Editor uses a Tree/Node system to show the nested conditionals in an intuitive way. There are four types of nodes in the Logic Editor:
 
@@ -206,13 +236,12 @@ Conditionals are the backbone of the Logic Editor. Conditionals can check Signal
 * Route Speed. The switches governed by this signal (if any exist) have a defined maximum speed at which trains are allowed to pass through them. Each speed has a numeric value, and it is possible to compare them like any numbers.
 * Next Signal Rule. The next signal after this one (if one exists) may be showing one of the defined rules for this system.
 * Next Signal Speed. The next signal after this one (if one exists) will have a defined speed limit associated with it. Each speed has a numeric value, and it is possible to compare them like any numbers.
+* Next Signal Diverging. The next signal after this one (if one exists) are either set up for a DIVERGING or MAIN path.
 * CTC State. Dispatchers can issue commands to signals by setting their CTC state, which can be HOLD, ALLOW (Includes ONCE), or FORCE.
 
-Additionally, the Logic Function is capable of processing Tags. Signals are given tags in Hammer by the mapper and give extra information to help choose a rule to display. In our example, we have three tags:
+Additionally, the Logic Function is capable of processing Tags. Signals are given tags in Hammer by the mapper and give extra information to help choose a rule to display. In our example, we have just one tag:
 
 * `abs` will be used to designate a signal as an ABS (permissive) signal, which will display Stop and Proceed instead of Stop.
-* `medium` will be used to force a signal to show MEDIUM (or lower) speed aspects.
-* `adv` will be used to allow the signal to show Advance Approach if the next signal is Approach. This tag should only be placed on signals with two or three heads; if there's only one head, this signal would just look like Approach.
 
 Let's start by setting the first conditional. Conditionals that are evaluated first have priority over ones that are done later. We're going to want the first conditional to be true in the most restrictive circumstances: If the Dispatcher wants to hold a train, if the track ahead is occupied, or if the route speed requires you to stop (this shouldn't normally be possible, but just in case).
 
