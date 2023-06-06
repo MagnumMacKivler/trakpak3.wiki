@@ -278,14 +278,14 @@ The conditional node should read "IF ( TAGS.abs )". If the signal has the "abs" 
 
 That takes care of all possibilities for the most restrictive track conditions. Now, we add the logic for the less and less restrictive track conditions. Because this is a speed signaling system, the logic function should process the lower speeds first and go up from there. Now that you have the basics of node addition down, I'm going to show the steps at a higher level.
 
-1. Add a third conditional to the first conditional's "ELSE" node. Set the conditional to check if the Route Speed is Equal to MEDIUM or the signal has the "Medium" tag.
+1. Add a third conditional to the first conditional's "ELSE" node. Set the conditional to check if the Route Speed is Equal to MEDIUM.
 2. Add a fourth conditional to the third conditional's "THEN" node. Set the conditional to check if the Next Signal Speed is Less Than MEDIUM.
 3. Add an aspect return for "Medium Approach" to the fourth conditional's "THEN" node.
 4. Add a fifth conditional to the fourth conditional's "ELSE" node. Set the conditional to check if the Next Signal Speed is Equal to MEDIUM.
 5. Add an aspect return for "Medium Approach Medium" to the fifth conditional's "THEN" node.
 6. Add an aspect return for "Medium Clear" to the fifth conditional's "ELSE" node.
 
-![Imgur](https://i.imgur.com/9ycoamK.png)
+![Imgur](https://i.imgur.com/AuNZiZv.png)
 
 Now for the full speed aspects.
 
@@ -293,20 +293,22 @@ Now for the full speed aspects.
 2. Add an aspect return for "Approach" to the sixth conditional's "THEN" node.
 3. Add a seventh conditional to the sixth conditional's "ELSE" node. Set the conditional to check if the Next Signal Speed is Equal to MEDIUM.
 4. Add an aspect return for "Approach Medium" to the seventh conditional's "THEN" node.
-5. Add an eighth conditional to the seventh conditional's "ELSE" node. Set the conditional to check if the signal has the "adv" tag and the Next Signal Rule is "Approach".
+5. Add an eighth conditional to the seventh conditional's "ELSE" node. Set the conditional to check if the Next Signal Rule is "Approach".
 6. Add an aspect return for "Advance Approach" to the eighth conditional's "THEN" node.
 7. Add an aspect return for "Clear" to the eighth conditional's "ELSE" node.
 
 When all is said and done, every single THEN and ELSE node should have something attached to it.
 
-![Imgur](https://i.imgur.com/FN3czTC.png)
+![Imgur](https://i.imgur.com/TILKYPU.png)
+
+(Parts of the logic tree collapsed so it would all fit in the window.)
 
 Once your logic function is complete, press the `Write Logic Function` button to compile this code, and of course, save.
 
 Some last thoughts before we leave the Logic Editor:
 * This signal system does not have any Restricting aspects, nor any way to show Stop and Proceed except by using a number plate. As a result, there's no safe way to allow the CTC FORCE function to be used. Normally, the very first conditional should check if CTC State is "FORCE" and prescribe a Restricting aspect accordingly; the Hold/Stop aspects normally come after that.
 * There is no way to move nodes, except by deleting and manually re-making them.
-* Different signal systems may use different Signal Parameters. A route signaling system, for example, would use the "Route Diverging" parameter instead of "Route Speed".
+* Different signal systems may use different Signal Parameters. A route signaling system, for example, would use the "Route Diverging" and "Next Signal Diverging" parameters instead of "Route Speed" and "Next Signal Speed".
 * You should try to avoid using the "Next Signal Rule" parameter whenever possible. Because signal rules are referenced by name, this may result in incompatibilities with other systems.
 * You can collapse and expand nodes to keep the workspace cleaner while you're working on the Logic Function.
 
@@ -316,7 +318,7 @@ The Logic Editor is one of the most complex parts of making a signal system; kee
 
 By this point, your custom signal system should be ready to use in a map! The last part to this tutorial will show you how to test everything without needing to set up a map to do it. Use the tabs at the top to navigate to the `Signal Simulator` window.
 
-![Imgur](https://i.imgur.com/BbSqTA0.png)
+![Imgur](https://i.imgur.com/6fVlnRt.png)
 
 The Signal Simulator allows you to combine every set of conditions at your disposal and see how the signal will respond. As in the Signal Interpretations window, there are configurable preview models for you to set. On the left, you have the "Local" signal, and all the track conditions that apply to it; on the right, you have the "Next" signal, whose only job is to provide Rule and Route Speed info for the Local signal to process.
 
@@ -324,7 +326,7 @@ Additionally, the text in the bottom-center will indicate if your Logic Function
 
 Have fun trying out different signal combinations and playing with your new system!
 
-![Imgur](https://i.imgur.com/rbwo5wS.png)
+![Imgur](https://i.imgur.com/cagisha.png)
 
 # Usage in Maps
 
