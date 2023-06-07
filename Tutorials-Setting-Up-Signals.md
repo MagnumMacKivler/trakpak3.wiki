@@ -1,3 +1,5 @@
+![Imgur](https://i.imgur.com/S7HY2Rb.png)
+
 [Back to Hammer Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Hammer)
 
 [Back to Adding Signals To Your Map](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Adding-Signals-to-your-Map)
