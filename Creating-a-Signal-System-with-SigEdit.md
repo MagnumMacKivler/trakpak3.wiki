@@ -119,11 +119,13 @@ Tags are additional information that the mapper can assign to a signal to give i
 
 1. In the Tag Name box, type the name of the tag you wish to add. For our example, type "abs". This will be used to make automatic block signals display Stop and Proceed instead of Stop.
 2. Press `Add Tag`. The tag should now appear in the list on the right.
-3. Repeat steps 1 & 2 for all the tags your system will support. Some other signals can use tags to designate grade signals, but our example doesn't have them, so we'll just keep 'abs' for now.
+3. Repeat steps 1 & 2 to add the tag "adv". This tag is to designate signals with 2 or more heads that are capable of showing **Adv**anced Approach, which is yellow over yellow in this signal system. Signals without this tag won't be able to display Advanced Approach, which is what we want for single-headed signals.
+
+Any number of tags can be assigned this way. Some other signals can use tags to designate grade signals, but our example doesn't have them, so we'll just keep 'abs' and 'adv' for now.
 
 Don't forget to save!
 
-![Imgur](https://i.imgur.com/17Vt47p.png)
+![Imgur](https://i.imgur.com/3UHLWN6.png)
 
 # Signal Interpretations
 
@@ -293,13 +295,13 @@ Now for the full speed aspects.
 2. Add an aspect return for "Approach" to the sixth conditional's "THEN" node.
 3. Add a seventh conditional to the sixth conditional's "ELSE" node. Set the conditional to check if the Next Signal Speed is Equal to MEDIUM.
 4. Add an aspect return for "Approach Medium" to the seventh conditional's "THEN" node.
-5. Add an eighth conditional to the seventh conditional's "ELSE" node. Set the conditional to check if the Next Signal Rule is "Approach".
+5. Add an eighth conditional to the seventh conditional's "ELSE" node. Set the conditional to check if the Next Signal Rule is "Approach", AND the tag "adv" is true.
 6. Add an aspect return for "Advance Approach" to the eighth conditional's "THEN" node.
 7. Add an aspect return for "Clear" to the eighth conditional's "ELSE" node.
 
 When all is said and done, every single THEN and ELSE node should have something attached to it.
 
-![Imgur](https://i.imgur.com/TILKYPU.png)
+![Imgur](https://i.imgur.com/wl118RP.png)
 
 (Parts of the logic tree collapsed so it would all fit in the window.)
 
@@ -318,7 +320,7 @@ The Logic Editor is one of the most complex parts of making a signal system; kee
 
 By this point, your custom signal system should be ready to use in a map! The last part to this tutorial will show you how to test everything without needing to set up a map to do it. Use the tabs at the top to navigate to the `Signal Simulator` window.
 
-![Imgur](https://i.imgur.com/6fVlnRt.png)
+![Imgur](https://i.imgur.com/QuK697e.png)
 
 The Signal Simulator allows you to combine every set of conditions at your disposal and see how the signal will respond. As in the Signal Interpretations window, there are configurable preview models for you to set. On the left, you have the "Local" signal, and all the track conditions that apply to it; on the right, you have the "Next" signal, whose only job is to provide Rule and Route Speed info for the Local signal to process.
 
@@ -326,7 +328,7 @@ Additionally, the text in the bottom-center will indicate if your Logic Function
 
 Have fun trying out different signal combinations and playing with your new system!
 
-![Imgur](https://i.imgur.com/cagisha.png)
+![Imgur](https://i.imgur.com/4PwRVZ4.png)
 
 # Usage in Maps
 
