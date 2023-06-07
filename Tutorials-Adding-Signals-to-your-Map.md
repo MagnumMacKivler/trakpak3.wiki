@@ -10,7 +10,7 @@ The general order you will need to follow to set up signals is:
 
 2. Place the track (In Hammer). Obviously, you're going to need track first before you add signals.
 
-3. [Place Signal Blocks, Signals, and Set Up Interlockings](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Setting-Up-Signals) (In Hammer). This is where you place all the Hammer entities needed to make the signals work.
+3. [Place Signals and Blocks](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer) (In Hammer). This is where you place all the Hammer entities needed to make the signals work.
 
 4. Place Track Nodes and Link Signal Blocks (In Gmod). This is where you tell the signal blocks where exactly to look for trains, using Trakpak3's custom tools.
 
