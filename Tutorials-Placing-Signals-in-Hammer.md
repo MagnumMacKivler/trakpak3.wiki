@@ -50,7 +50,7 @@ One last template for this tutorial, an Approach Signal. An Approach signal is a
 
 You should be getting the hang of this by now. feel free to make as many signal templates as you want, since you can always hide them with Visgroups and keep them from being put into the final map.
 
-# Place the Rest of the Signals
+# Place the Signals
 
 Clone (shift+drag), copy/paste, or insert as a prefab, do whichever is most natural to you, to place the signals where you want them in the map. My advice to you is to try and place all the signals before setting any more of the keyvalues... this allows you to freely "steal" parts off of other, nearby signals without needing to worry about making sure all the names and what-have-you are correct.
 
@@ -58,7 +58,7 @@ Clone (shift+drag), copy/paste, or insert as a prefab, do whichever is most natu
 
 You're going to want to start by placing Junction Signals at all the mainline junctions (sometimes called interlockings or control points) where there are two or more paths, or the only path requires medium speed. Those were the ones with two heads, but no number plate.
 
-What constitutes a mainline junction? Not every switch on the mainline needs to be one... in general, if the switch can lead to another mainline, a yard, a branch line, or a very large industry (such as a coal mine or steel mill), it should be treated as a mainline junction. If the switch leads to a small industry, a short siding, or some other track feature that's not signaled ("dark territory") and not expected to have a lot of traffic, you don't necessarily need to put a junction signal in front of it, as long as your ABS signals can display a restrictive indication like Restricting or Stop and Proceed (our ABS signals can!).
+What constitutes a mainline junction? Not every switch on the mainline needs to be one... in general, if the switch can lead to another mainline, a yard, a branch line, or a very large industry (such as a coal mine or steel mill), it should be treated as a mainline junction. If the switch leads to a small industry, a short siding, or some other track feature that's not signaled ("dark territory") and not expected to have a lot of traffic, you don't necessarily need to put a junction signal in front of it, as long as your ABS signals can display a restrictive indication like Restricting or Stop and Proceed (the Delaware and Hudson ABS signals can!).
 
 Place the Junction Signals as close as possible to the first switch in a junction, but leave a little bit of room (about 128 to 256 units) between it and the start of the switch. Importantly, **make sure that the signal can be spotted from a good distance away!** Be careful if there are blind curves or obstacles in the way; if an engineer can't see a signal until they're about to pass it, the track speed limit should be reduced.
 
@@ -71,3 +71,58 @@ Now, place another 2-headed Junction Signal on the curved side of the switch, si
 The straight side of the switch only needs a 1-headed Home signal, since the only path through the junction is at Full speed.
 
 ![Imgur](https://i.imgur.com/CQJKBD4.png)
+
+You may notice, when selecting the tp3_signal_master, that there is a white circle in the 2D views, and a purple sphere in the 3D view. This is not the model origin; it's the Cab Signal Pos. When a train equipped with a Cab Signal Box passes over it, it will gather some information about the signal and may even stop the train if it passes an absolute Stop at too great a speed (SPAD). Using the 2D views, drag the white circle onto the tracks, about the height of the railhead, and about 128-256 units in front of the signal. Putting it too close to the signal, or behind it, may cause trains to SPAD even if the signal is clear! **You will need to do this for all signals, not just Junction Signals!**
+
+![Imgur](https://i.imgur.com/hzDDLcj.png)
+
+Here is what a signal installation could look like for the crossover further on down the line. Note the tracks with 2 available paths are governed by 2-headed signals, and the other tracks have 1-headed signals, just like the junction from before.
+
+![Imgur](https://i.imgur.com/2A2RjE2.png)
+
+If you have several junctions really close to each other (so close that there's no way an average train would be able to fit in between them), consider combining the two junctions into one and omitting the signals between the switches. I'm only keeping them here for the purposes of the demonstration.
+
+## Add Approach Signals
+
+Once all the Junction Signals are placed, you should place the Approach Signals. Approach Signals are used to warn trains in advance of any non-normal route conditions... For example, using the Delaware & Hudson system, if a Junction Signal is showing Medium Clear, the Approach Signal will show Approach Medium, as in, "the next signal is a medium speed signal." Approach Signals should be one block before the Junction Signals... if there are two junctions separated by only one block, Approach Signals are not necessary, since the previous Junction Signal can act as an Approach Signal for the next one.
+
+Signal Blocks should generally be long enough to fit an entire train... the signal system works better with longer blocks! But just so everything can fit into a screenshot, here's an example placement for an Approach Signal:
+
+![Imgur](https://i.imgur.com/rMzAj3N.png)
+
+## Add ABS Signals
+
+Once all the Approach Signals are placed, you can split up the remainder of the tracks with ABS Signals. Remember the guidance about block lengths and signal visibility from before.
+
+![Imgur](https://i.imgur.com/jzVGwSh.png)
+
+### Place Signal Blocks
+
+After all the signals have been placed, it's time to place the actual `tp3_signal_block` entities that the signal system interfaces with. This entity functions like a general purpose track circuit, detecting the presence of trains and translating that to a Boolean true or false state.
+
+![Imgur](https://i.imgur.com/aCcMxwp.png)
+
+The actual area the tp3_signal_block governs will be set in Gmod, later... for now, all you need to do is place the entity and configure a keyvalue or two. The `Scan Speed` keyvalue is of interest here; the signal blocks work by checking individual segments, so shorter/straighter blocks can have fewer segments and can get away with a slower Scan Speed. If you're not sure, it's totally fine to leave them all at "Normal (10/s)".
+
+Place the entities somewhere it can be easily found in Hammer and in Gmod... the most logical place to put them is beside the track it governs.
+
+![Imgur](https://i.imgur.com/UPhcGmr.png)
+
+Don't worry about placing signal blocks on/in junctions, for now... most junctions are small enough that it won't be a problem. I'll go into detail on how to set up junctions with signal blocks later on.
+
+# Name Everything
+
+Now that all the signals and blocks have been placed, it's finally time to name all the entities you've placed. I recommend figuring out a standardized naming scheme to make the process easier... for example, if I've got a part of the map called "area1", I would name the master signals "sig_area1_1", "sig_area1_2", etc. The slave signals would be "sig_area1_1a", "sig_area1_2a", etc. The blocks would be "block_area1_1", "block_area1_2", and so on.
+
+# Entity Links and Other Keyvalues
+
+For signals with more than one head, set the tp3_signal_master's `Slave Signal 1` and `Slave Signal 2` (as applicable) to the tp3_signal_slave(s) on the appropriate mast. The eyedropper button is recommended for this.
+
+For non-Junction Signals, set the Signal Block keyvalue to the tp3_signal_block the signal is meant to monitor, and the Next Signal keyvalue to the next tp3_signal_master after it. You could set these for Junction Signals too, but it's not necessary--that will be set up in Gmod after the map is compiled.
+
+A signal doesn't require a Block or a Next Signal in order to function. Signals at off-map tracks, or signals leading into unsignaled "dark" territory are some examples.
+
+For Junction Signals, there are a couple other tp3_signal_master keyvalues that may be of interest.
+
++ `Starting CTC State`. If you intend to set up a dispatch board with your map, you may want to consider changing this keyvalue to "Hold" on Junction signals. The dispatcher has the ability to set certain signals to either Hold a train (displaying a Stop indication regardless of track conditions) or to Allow it to pass, track conditions permitting. Because ABS Signals have no dispatcher control, they must always be set to Allow; with Junction Signals that will be on the dispatch board, however, the mapper can choose to have them default to one state or the other.
++ `Interlock Path Switches`. This is a safety feature to prevent switches from being changed in front of an oncoming train. If set to "Yes", the signal will lock all the switches in the current path if the CTC State is set to Allow, and release them if set to Hold. If a signal is not meant to be on a dispatch board, this should be set to "No".
