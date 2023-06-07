@@ -1,5 +1,7 @@
 [Back to In-Game Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Ingame)
 
+[Back to Adding Signals to your Map](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Adding-Signals-to-your-Map)
+
 In this tutorial, we'll walk through how to create a simple signaling system using SigEdit, Trakpak3's in-game signal system editor.
 
 # Table of Contents
