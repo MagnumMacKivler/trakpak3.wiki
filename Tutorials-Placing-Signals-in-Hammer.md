@@ -6,6 +6,30 @@ This tutorial will teach you how to do set up signals in Hammer, before finishin
 
 # Table of Contents
 
+[Introduction](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#introduction)
+
+[Make Signal Templates](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#make-signal-templates)
+
+[Place the Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#place-the-signals)
+
++ [Start with the Junction Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#start-with-the-junction-signals)
++ [Add Approach Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#add-approach-signals)
++ [Add ABS Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#add-abs-signals)
+
+[Place Signal Blocks](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#place-signal-blocks)
+
+[Name Everything](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#name-everything)
+
+[Entity Links and Other Keyvalues](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#entity-links-and-other-keyvalues)
+
+[Bidirectional Track Controllers](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#bidirectional-track-controllers)
+
+[Compile the Map!](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#compile-the-map)
+
+[Install the Signal System Files](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#install-the-signal-system-files)
+
+[Outro](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer#outro)
+
 # Introduction
 
 To demonstrate the process of setting up signals, I made a simple test map consisting of a single track mainline that turns into a double track mainline, a junction, and a stub track that won't be signaled (a good example for industries, branch lines, and yards).
@@ -96,7 +120,7 @@ Once all the Approach Signals are placed, you can split up the remainder of the 
 
 ![Imgur](https://i.imgur.com/jzVGwSh.png)
 
-### Place Signal Blocks
+# Place Signal Blocks
 
 After all the signals have been placed, it's time to place the actual `tp3_signal_block` entities that the signal system interfaces with. This entity functions like a general purpose track circuit, detecting the presence of trains and translating that to a Boolean true or false state.
 
