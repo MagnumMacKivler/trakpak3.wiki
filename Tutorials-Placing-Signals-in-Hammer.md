@@ -221,6 +221,8 @@ If you're having trouble changing the file extension (or can't even see it), go 
 
 ![Imgur](https://i.imgur.com/5TUvoCk.png)
 
+Remember, a map can use multiple signal systems if desired.
+
 # Outro
 
 And that's it for the Hammer setup! The next step is to boot up the map in Gmod, and finish the signal system setup in-game.
