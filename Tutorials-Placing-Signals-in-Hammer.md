@@ -112,7 +112,11 @@ Don't worry about placing signal blocks on/in junctions, for now... most junctio
 
 # Name Everything
 
-Now that all the signals and blocks have been placed, it's finally time to name all the entities you've placed. I recommend figuring out a standardized naming scheme to make the process easier... for example, if I've got a part of the map called "area1", I would name the master signals "sig_area1_1", "sig_area1_2", etc. The slave signals would be "sig_area1_1a", "sig_area1_2a", etc. The blocks would be "block_area1_1", "block_area1_2", and so on.
+Now that all the signals and blocks have been placed, it's finally time to name all the entities you've placed. Why wait until now, you ask? Well...
+
+![Imgur](https://i.imgur.com/XgEYPpu.png)
+
+I recommend figuring out a standardized naming scheme to make the process easier... for example, if I've got a part of the map called "area1", I would name the master signals "sig_area1_1", "sig_area1_2", etc. The slave signals would be "sig_area1_1a", "sig_area1_2a", etc. The blocks would be "block_area1_1", "block_area1_2", and so on.
 
 # Entity Links and Other Keyvalues
 
@@ -126,3 +130,51 @@ For Junction Signals, there are a couple other tp3_signal_master keyvalues that 
 
 + `Starting CTC State`. If you intend to set up a dispatch board with your map, you may want to consider changing this keyvalue to "Hold" on Junction signals. The dispatcher has the ability to set certain signals to either Hold a train (displaying a Stop indication regardless of track conditions) or to Allow it to pass, track conditions permitting. Because ABS Signals have no dispatcher control, they must always be set to Allow; with Junction Signals that will be on the dispatch board, however, the mapper can choose to have them default to one state or the other.
 + `Interlock Path Switches`. This is a safety feature to prevent switches from being changed in front of an oncoming train. If set to "Yes", the signal will lock all the switches in the current path if the CTC State is set to Allow, and release them if set to Hold. If a signal is not meant to be on a dispatch board, this should be set to "No".
+
+# Bidirectional Track Controllers
+
+If you are making a map with multi-block stretches of single track, you may be interested in a way to automatically prevent trains from entering the string of blocks at opposite ends and having a "cornfield meet", while still allowing trains moving in the same direction to follow each other. There is an entity that does this! For each string of blocks, spawn one `tp3_bidirectional` entity. 
+
+![Imgur](https://i.imgur.com/OmtWO1O.png)
+
+Name the controller if desired. Set "Block 1" to the first tp3_signal_block in a chain, then "Block 2" to the second tp3_signal_block, and so on. If you have more than 8 Blocks, you can add extra keyvalues by turning SmartEdit off, and adding keyvalues named "block_9", "block_10", etc.
+
+![Imgur](https://i.imgur.com/zYW86xa.png)
+
+Next, find the signals that control entry into the string of blocks. This should not be an ABS signal... They should be Junction/Home signals at the last switch before entering the single track. (I added one here just to demonstrate, though in a real map there should be a full block in between it and the first ABS signal). Since this was protecting the entry into "Block 1", we'll call this the "Bottom" of the chain.
+
+![Imgur](https://i.imgur.com/ZvZmoeG.png)
+
+At the other end, these two signals guard the entrance into the single track. Since they are protecting entry into "Block 4" (the highest number block in the chain), we'll call this the "Top" of the chain.
+
+![Imgur](https://i.imgur.com/ztgUvBS.png)
+
+The other two signals which grant entry into the chain are in the middle, so we'll call them the "Middle" signals.
+
+![Imgur](https://i.imgur.com/rjoSn0C.png)
+
+Open up the Outputs tab in the tp3_bidirectional entity, and add the following outputs:
+
+**For each "Bottom" Signal:**
++ OnTopOccupied -> (signal name) -> SetCTC_Hold
++ OnMiddleOccupied -> (signal name) -> SetCTC_Hold
++ OnChainClear -> (signal name) -> SetCTC_Allow
+
+**For each "Top" Signal:**
++ OnBottomOccupied -> (signal name) -> SetCTC_Hold
++ OnMiddleOccupied -> (signal name) -> SetCTC_Hold
++ OnChainClear -> (signal name) -> SetCTC_Allow
+
+**For each "Middle" Signal:**
++ OnTopOccupied -> (signal name) -> SetCTC_Hold
++ OnBottomOccupied -> (signal name) -> SetCTC_Hold
++ OnMiddleOccupied -> (signal name) -> SetCTC_Hold
++ OnChainClear -> (signal name) -> SetCTC_Allow
+
+![Imgur](https://i.imgur.com/ZiCDfq5.png)
+
+So, what does all this do? Let's say a train enters the "Bottom" block. All the signals except for the Bottom ones are set to CTC Hold--in other words, forcing a Stop signal regardless of track conditions. This allows additional trains to follow if they're coming up from the Bottom, but won't let any trains in from the Top or Middle. Once the first train enters the chain, the state of the tp3_bidirectional changes, so the trains can move from block to block without affecting any of the signals, until ALL the blocks are clear. Once that happens, the tp3_bidirectional resets all the signals to CTC Allow again, letting trains enter the chain from any direction once more.
+
+A train entering from the Middle is a special case, and will drop all the entry signals to CTC Hold instead of making an exception.
+
+This system is handy for controlling traffic on maps with no CTC (Dispatch Boards). In real life, the dispatcher would intelligently admit trains into single track so that cornfield meets are avoided.
