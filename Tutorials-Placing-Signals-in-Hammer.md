@@ -178,3 +178,25 @@ So, what does all this do? Let's say a train enters the "Bottom" block. All the 
 A train entering from the Middle is a special case, and will drop all the entry signals to CTC Hold instead of making an exception.
 
 This system is handy for controlling traffic on maps with no CTC (Dispatch Boards). In real life, the dispatcher would intelligently admit trains into single track so that cornfield meets are avoided.
+
+# Compile the Map!
+
+When you're ready, compile the map normally.
+
+# Install the Signal System Files
+
+Before we can hop into Gmod and finish up the setup process, there's one last thing we need to do. In order to use the Signal System we made, we have to copy it into a new folder and change its extension. Go into `GarrysMod\garrysmod\data\trakpak3\signalsystems` and find `delaware_and_hudson.txt`.
+
+Now open a second window and go into `GarrysMod\garrysmod\addons`. Make a legacy addon for your map by making a new folder with the map name (the map I used in this example is named "signal_tutorial" so I made a folder called "signal_tutorlal"). Make a subfolder inside that named "lua", then a subfolder inside that named "trakpak3", then a subfolder inside that named "signalsystems", and finally a subfolder inside that named after the map (again, "signal_tutorial" in my example). So you should end up with a folder structure like `addons\<mapname>\lua\trakpak3\signalsystems\<mapname>`.
+
+Go back to the first window and copy the signal system TXT file (delaware_and_hudson.txt) into the signal_tutorial folder in the second window. Then, change its extension to `.lua`.
+
+If you're having trouble changing the file extension (or can't even see it), go to the "File" tab on the top left of the window and click "Change folder and search options". Then, go to the "View" tab of the dialog that pops up, and un-check the box labeled "Hide extensions for known file types", then press OK. You should now be able to see (and edit) file extensions. Use this power wisely!
+
+![Imgur](https://i.imgur.com/RAGN9Yj.png)
+
+![Imgur](https://i.imgur.com/5TUvoCk.png)
+
+# Outro
+
+And that's it for the Hammer setup! The next step is to boot up the map in Gmod, and finish the signal system setup in-game.
