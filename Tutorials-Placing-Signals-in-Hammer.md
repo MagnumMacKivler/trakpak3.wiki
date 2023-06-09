@@ -2,6 +2,8 @@
 
 [Back to Adding Signals to your Map](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Adding-Signals-to-your-Map)
 
+[PREVIOUS Tutorial: Creating a Signal System with SigEdit](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Signal-System-with-SigEdit) | [NEXT Tutorial: Place Nodes and Configure Paths](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths)
+
 This tutorial will teach you how to do set up signals in Hammer, before finishing the setup in Gmod.
 
 # Table of Contents
