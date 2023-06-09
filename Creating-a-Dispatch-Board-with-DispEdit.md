@@ -129,3 +129,25 @@ There are a couple of options you can use to annotate the dispatch board. Track 
 ## Dispatch Proxies
 
 If you want to control something else in the map from a dispatch board, or simply want a generic icon, you can use a Dispatch Proxy. 
+
+### As a Dispatch-Hammer Interface
+
+In Hammer, place a `tp3_dispatch_proxy` entity. A Dispatch Proxy is a generic entity that allows for 2-way communication between the dispatch board and the Hammer I/O system.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/cb7465c9-a7d6-457c-abf9-837d07bd2988)
+
+Dispatch Proxies have 10 states (0 to 9). When a player presses the linked button on the dispatch board, the tp3_dispatch_proxy will fire one of 10 outputs based on which state it's in. For this example, we'll have the Dispatch Proxy control a door on the branch line.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/8f54b8ef-dbde-4e94-9bf8-8cbe9bd44f77)
+
+The proxy itself doesn't need any keyvalues changed except for the name. We'll say the Proxy should have three states... State 0 will be for when the door is shut, State 1 will be for when the door is moving, and State 2 will be for when the door is open.
+
+First, let's set up the outputs to control the door. When the Proxy is in State 0 (shut) and the player presses the button, we want it to open the door. Conversely, when the Proxy is in State 2 (open) and the player presses the button, we want it to shut the door. When the Proxy is in State 1 (moving), we want nothing to happen.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/eabcf23b-f849-40cb-bf3b-ba36e43c7f4f)
+
+Now, we'll set up the outputs for the door to change the state of the Proxy. When the door starts moving, open or close, it sets the state to 1 (moving). When the door is fully opened or fully closed, it sets the state to 2 or 0, respectively.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/a1bc00f5-4ba2-481a-ad4c-a72f1cbafdb2)
+
+Now, we recompile the map, and load back in...
