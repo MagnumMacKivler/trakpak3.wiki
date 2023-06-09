@@ -1,3 +1,5 @@
+[Back to Gmod Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Ingame)
+
 [Back to Adding Signals to your Map](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Adding-Signals-to-your-Map)
 
 [PREVIOUS Tutorial: Place Nodes and Configure Paths](https://github.com/MagnumMacKivler/trakpak3/wiki/Place-Nodes-and-Configure-Paths)
