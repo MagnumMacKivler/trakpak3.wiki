@@ -190,3 +190,32 @@ The righthand searchlight signal here probably should have been a 2-headed signa
 See, even the masters make mistakes when setting this stuff up... If you find you need to go back and correct something, don't fret! Just save your node and/or path configurator files, fix the error in the map, and load them up next time you launch the map! All the data is stored based on entity names, so even if the entity IDs change, everything still works. **This is why it is so critically important that all Trakpak3 entities have unique names.**
 
 ![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/442905a0-9a1c-40c7-818a-2b65c53aaaa4)
+
+# Install the Node and Path Config Files
+
+Similar to how we installed the Signal System Config earlier, we must now make new subfolders in the `lua\trakpak3` directory we created before. These subfolders will be called "nodes" and "pathconfig".
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/4d98ccb5-2e89-40f9-8760-6b143b59b346)
+
+Now, we have to copy the appropriate file from the `data\trakpak3\nodes` folder over into the `lua\trakpak3\nodes` folder, and the file from the `data\trakpak3\pathconfig` folder into the `lua\trakpak3\pathconfig` folder. Change both files to .lua.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/69cf6ad7-128d-4fcc-bb41-6d6f5fad05eb)
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/34692fb4-abdf-4f54-981c-116dd60b5592)
+
+And with that, the map should be ready to test!
+
+# Testing the Signals
+
+Reload the map, and as they say in New York City... Badda Bing!
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/0594c03e-0302-482c-ae59-cf62e1f1185b)
+
+Have fun playing with the signals, seeing how they respond. If you want to get an idea for how the signal block detection works, you can type `tp3_showhulls` (or `tp3_showhulls 2` for an even more detailed view), to see the blocks and how they respond to trains (props) in their way.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/84dd5957-73d2-4689-975f-65566a19c886)
+
+Another command you may find interesting is `tp3_signal_vision`. You're going to want to bind this to a key... `bind h +tp3_signal_vision` will make it so it will turn on when you hold down the key, and turn off when you release it. Signal Vision shows you the name, description, and speed of each signal you look at, so it makes a great aid for people who aren't familiar with whatever signals the map uses.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/521b98a7-ecaf-49ba-8124-f28ccfc76a14)
+
+That's all there is to basic signal setup! Have fun!
