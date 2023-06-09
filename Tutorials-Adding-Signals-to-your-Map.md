@@ -2,7 +2,7 @@
 
 # Adding Signals to your Map
 
-Signals are among the most complex features one can add with Trakpak3. As a result, this tutorial is going to be split up into multiple parts to help keep things organized.
+Signals are among the most complex--but worthwhile--features one can add with Trakpak3. As a result, this tutorial is going to be split up into multiple parts to help keep things organized and manageable.
 
 The general order you will need to follow to set up signals is:
 
