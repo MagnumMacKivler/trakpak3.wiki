@@ -13,3 +13,5 @@ The general order you will need to follow to set up signals is:
 3. [Place Nodes and Configure Paths](https://github.com/MagnumMacKivler/trakpak3/wiki/Place-Nodes-and-Configure-Paths) (In Gmod). This is where you tell the signal blocks where exactly to look for trains, and set up Junction signal logic, using Trakpak3's custom tools.
 
 4. [Create Dispatch Boards](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit) (In Gmod). An optional step, but useful for larger maps or maps designed for realistic operations. This tutorial uses the Trakpak3 Dispatch Board Editor.
+
+If you have any questions about the tutorials, please ask them in the Trakpak3 Discord! We will be happy to clarify and if necessary, fix issues with the tutorials.
