@@ -1,8 +1,30 @@
+[Back to Gmod Tutorials](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Ingame)
+
 [Back to Adding Signals To Your Map](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Adding-Signals-to-your-Map)
+
+[PREVIOUS Tutorial: Placing Signals in Hammer](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Placing-Signals-in-Hammer)
 
 This tutorial will teach you how to finish up the signal installation process, using Trakpak3's custom node and path editing tools.
 
 # Table of Contents
+
+[Table of Contents](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#introduction)
+
+[The Node Editor Tool](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#the-node-editor-tool)
+
++ [Place Nodes](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#place-nodes)
+
+[The Node Chainer Tool](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#the-node-chainer-tool)
+
+[The Path Configurator Tool](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#the-path-configurator-tool)
+
++ [The First Junction Signal](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#the-first-junction-signal)
++ [The Home Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#the-home-signals)
++ [The Second Junction Signal](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#the-second-junction-signal)
+
+[Install the Node and Path Config Files](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#install-the-node-and-path-config-files)
+
+[Testing the Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Place-Nodes-and-Configure-Paths#testing-the-signals)
 
 # Introduction
 
@@ -152,7 +174,7 @@ Don't forget to save! The path configs are saved in a separate file from the nod
 
 ![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/13b49896-c5cc-4e63-9eed-02525a5da029)
 
-# The Home Signals
+## The Home Signals
 
 The two signals on the other side of the switch also need paths configured in order to work! Unlike the first Junction signal, though, these only need one path each.
 
