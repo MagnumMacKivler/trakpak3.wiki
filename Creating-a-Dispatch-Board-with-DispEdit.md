@@ -4,6 +4,27 @@ This tutorial will show you how to create dispatch boards, using Trakpak3's Disp
 
 # Table of Contents
 
+[Introduction](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#introduction)
+
+[DispEdit](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#dispedit)
+
++ [Create the Board](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#create-the-board)
++ [Draw the Track Lines](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#draw-the-track-lines)
++ [Place Switch Controllers](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#place-switch-controllers)
++ [Place Block Detectors](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#place-block-detectors)
++ [Place Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#place-signals)
++ [Decorations](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#decorations)
++ [Dispatch Proxies](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#dispatch-proxies)
+    + [Placement in Hammer](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#placement-in-hammer)
+    + [Back in Gmod](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#back-in-gmod)
+    + [Proxies as Symbols](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#proxies-as-symbols)
+
+[Installing the Dispatch Board File](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#installing-the-dispatch-board-file)
+
+[Testing the Dispatch Board](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#testing-the-dispatch-board)
+
+[Bonus: Physical Dispatch Boards](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit#bonus-physical-dispatch-boards)
+
 # Introduction
 
 Load the map you want to make a dispatch board for... I'll be using the test map, "signal_tutorial", that we used previously.
