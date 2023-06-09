@@ -32,6 +32,10 @@ The dispatch board uses a grid system to allow for easy placement of elements. T
 
 ![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/d0014835-c276-4cec-b0ef-6aadbb1b6096)
 
+And of course, don't forget to save! The Save button is right in the top right corner of the editor.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/9061a669-2bb8-4a6b-bb2d-63d00260a608)
+
 ## Draw the Track Lines
 
 The first thing a dispatch board needs is a diagram of the track itself. On the right side of the editor, you should see a selection of buttons labeled "Add Elements". Select the one for "Track Line".
@@ -130,7 +134,7 @@ There are a couple of options you can use to annotate the dispatch board. Track 
 
 If you want to control something else in the map from a dispatch board, or simply want a generic icon, you can use a Dispatch Proxy. 
 
-### As a Dispatch-Hammer Interface
+### Placement in Hammer
 
 In Hammer, place a `tp3_dispatch_proxy` entity. A Dispatch Proxy is a generic entity that allows for 2-way communication between the dispatch board and the Hammer I/O system.
 
@@ -150,4 +154,60 @@ Now, we'll set up the outputs for the door to change the state of the Proxy. Whe
 
 ![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/a1bc00f5-4ba2-481a-ad4c-a72f1cbafdb2)
 
-Now, we recompile the map, and load back in...
+Now, we recompile the map.
+
+### Back in Gmod
+
+Load the map once again. Once you open DispEdit, press the "Load from Save" button to load the board we were working on before.
+
+Add a Dispatch Proxy element near the end of the branch. You'll notice this one has a lot of properties! There will be an icon and a color option for each state, though we'll only need 0, 1, and 2.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/6c0deac2-614f-409b-a68e-092a75fb459c)
+
+Changing the color for each state is self-explanatory. To change the icon, you can open the Icon Browser located in the bottom left corner of the editor.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/f142327c-6a74-4f63-ac17-241fc1b9d60d)
+
+We'll select the Letter S icon first, for the "Shut" state. Select the appropriate icon, then press Copy to Clipboard. The icon can now be pasted into the "icon0" property. While we're at it, let's change "color0" to light red (255 127 127) to show that the door is shut and impassable. 
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/a95fb519-7021-49d0-913c-6bda77745058)
+
+Now, we can repeat the process for states 1 and 2. Set icon1 to the Hourglass icon (switch_hourglass_lit.png), and leave color1 as white (255 255 255). Set icon2 to the Letter O icon, for "Open", and set color2 to light green (127 255 127).
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/ad3adde9-32d7-484c-b28e-294610e8f0a6)
+
+Lastly, we need to add the Proxy entity's name. There's no easy way to copy this, so just type the name from Hammer into the property box. In this example, it was "proxy_door1".
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/76e3d039-18cf-422e-8ac5-b221fa5d2df5)
+
+### Proxies as Symbols
+
+The Dispatch Proxy elements are unique in that they don't actually need to be linked to anything to exist. You can simply use them as a symbol on the dispatch board with an icon and color of your choice, in the state0/color0 properties.
+
+# Installing the Dispatch Board File
+
+Save the dispatch board one last time. Just like the Node and Path Config files, the dispatch board file must be copied into a new subfolder and changed to .lua. You know the drill.
+
+Make a subfolder in `lua\trakpak3` named "dispatch". Copy the appropriate file from `data\trakpak3\dispatch` into `lua\trakpak3\dispatch` and change that sucker to .lua.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/6c7a8983-cc91-4d5c-bb42-fd9fd4f9b5c5)
+
+# Testing the Dispatch Board
+
+Reload the map one last time, and bind a key to `tp3_dispatch`. If all went well, your dispatch board should look great!
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/92c6f24b-efc7-49b2-a719-78a0b0c3bc49)
+
+Switches and CTC signals should be controllable from the board, as well as that door on the branch we made.
+
+Also, fun fact, you can right click any switch, signal, and even block detectors to teleport to them.
+
+# Bonus: Physical Dispatch Boards
+
+After the Dispatch Board is ready to use, you can add "physical" dispatch boards in Hammer with the `tp3_dispatch_board` entity. Place one in Hammer, set the `Dispatch Board Name` to the name of the page you want to use (ours was "Tutorial"), and drag the moveable origin. The board will be projected as a rectangle with the top left corner being the entity itself, and the bottom right corner being the moveable origin. Try to keep a rough 4:3 aspect ratio and make sure it's big enough that the buttons won't get squished together.
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/ac07b83d-f67a-4b9c-9b36-8db3603a4b31)
+
+![image](https://github.com/MagnumMacKivler/trakpak3/assets/34873760/f6e34239-5473-4edd-8d77-d56a69600c37)
+
+As they say in Looney Toons... That's all, folks!
