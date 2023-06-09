@@ -2,7 +2,7 @@
 
 [Back to Adding Signals To Your Map](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Adding-Signals-to-your-Map)
 
-[PREVIOUS Tutorial: Placing Signals in Hammer](https://github.com/MagnumMacKivler/trakpak3/wiki/Placing-Signals-in-Hammer)
+[PREVIOUS Tutorial: Placing Signals in Hammer](https://github.com/MagnumMacKivler/trakpak3/wiki/Placing-Signals-in-Hammer) | [NEXT Tutorial: Creating a Dispatch Board with DispEdit](https://github.com/MagnumMacKivler/trakpak3/wiki/Creating-a-Dispatch-Board-with-DispEdit)
 
 This tutorial will teach you how to finish up the signal installation process, using Trakpak3's custom node and path editing tools.
 
