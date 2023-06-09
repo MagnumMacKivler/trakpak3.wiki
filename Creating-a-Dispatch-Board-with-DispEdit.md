@@ -1,6 +1,8 @@
 [Back to Adding Signals to your Map](https://github.com/MagnumMacKivler/trakpak3/wiki/Tutorials-Adding-Signals-to-your-Map)
 
-This tutorial will show you how to create dispatch boards, using Trakpak3's Dispatch Board Editor (DispEdit)
+[PREVIOUS Tutorial: Place Nodes and Configure Paths](https://github.com/MagnumMacKivler/trakpak3/wiki/Place-Nodes-and-Configure-Paths)
+
+This tutorial will show you how to create dispatch boards, using Trakpak3's Dispatch Board Editor (DispEdit)!
 
 # Table of Contents
 
