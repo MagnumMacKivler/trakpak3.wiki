@@ -18,7 +18,7 @@
 
 * [Hall Disc (Banjo) Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Hall-Disc,-Single)
 
-* Railroad Crossing Signals
+* [Railroad Crossing Signals](https://github.com/MagnumMacKivler/trakpak3/wiki/BGAS-Crossing-Signals)
 
 ### Signal Accessories
 
