@@ -65,7 +65,7 @@ Example: `_+1056x-0256x+016up`
 
 ### Banked Arcs
 
-`banked\r2048\ab0fw_8lt_left_0pg_fb_+2048x-2048x0000.mdl`
+`banked\r2048\ab0fw_8lt_left_0pg_4h_24s_0f4_0b0_+2048x-2048x0000_drp.mdl`
 
 * `r2048\` for the radius (subfolder),
 * `ab` for "Arc, Banked",
@@ -73,9 +73,12 @@ Example: `_+1056x-0256x+016up`
 * `_8lt` for the ending direction,
 * `_left` for the relative direction of the curve (as seen by the train),
 * `_0pg` for the percent grade,
-* `_f` for the starting bank state (f for "flat", b for "banked"),
-* `b` for the ending bank state,
-* `_+2048x-2048x0000` for the endpoint dimensions.
+* `_4h` for the bank height,
+* `_24s` for the number of segments,
+* `_0f4` for the starting blend (0 to 4, f for "flat"),
+* `_0b0` for the ending blend (0 to 0, b for "banked",
+* `_+2048x-2048x0000` for the endpoint dimensions,
+* `_drp` for double rail precision (JH version 1.6+ only).
 
 ### Bends
 
