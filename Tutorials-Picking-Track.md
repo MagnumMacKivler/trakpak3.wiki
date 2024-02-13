@@ -6,7 +6,7 @@ Trakpak3 track sets can have a staggering number of models. This guide will go t
 
 ## Picking a Track Pack
 
-Before you can select a track piece, you need to know what track pack you'll be looking in. Trakpak3 track packs are usually grouped by gauge, but there can be other groups as well. For example, RSG tracks can be found in `models\trakpak3_rsg`, but RSG *bridge* tracks can be found in `models\trakpak3_rsg_bridge`, and RSG *guard* rails in `models\trakpak3_rsg_guard`. Remember that Hammer's model browser uses backslashes ( \ ) to delineate folders.
+Before you can select a track piece, you need to know what track pack you'll be looking in. Trakpak3 track packs are usually grouped by gauge, but there can be other groups as well. For example, RSG tracks can be found in `models\trakpak3_rsg`, but RSG *bridge* tracks can be found in `models\trakpak3_rsg_bridge`, and RSG *guard* rails in `models\trakpak3_rsg_guard`. Remember that Hammer's model browser uses backslashes ( \ ) to delineate folders, but hammer entity keyvalues (the actual value used for the model) uses forward slashes ( / ).
 
 ## Deciphering Codes
 
