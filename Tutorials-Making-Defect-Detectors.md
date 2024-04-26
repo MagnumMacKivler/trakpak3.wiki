@@ -53,7 +53,7 @@ Set the minimum detection speed. It gives a conversion ratio in the description,
 
 The ambient temperature mins and maxes are for the detector readout and don't really affect anything.
 
-Pick a sound font name next. The sound fonts are listed in cl_defect_detector.lua. I was going to make a list of the sounds on the wiki at some point but never got around to it, oops.
+Pick a sound font name next. The sound fonts are listed in [cl_defect_detector.lua](https://github.com/MagnumMacKivler/trakpak3/blob/master/Gmod/addons/trakpak3/lua/trakpak3/cl_defect_detector.lua). I was going to make a list of the sounds on the wiki at some point but never got around to it, oops.
 The sound fonts currently available are:
 1. `ge` (the standard GE defect detector sound font)
 2. `paree` (I had a friend of mine record a soundset for me)
